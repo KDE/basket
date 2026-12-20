@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: ru\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-14 00:46+0000\n"
-"PO-Revision-Date: 2026-11-11 20:47+0200\n"
+"PO-Revision-Date: 2026-12-19 08:59+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -812,7 +812,7 @@ msgid ""
 "Right click for more options"
 msgstr ""
 "Сгруппировать заметку с нижней\n"
-"Щёкните правой клавишей мыши для других вариантов"
+"Щёлкните правой клавишей мыши для других вариантов"
 
 #: src/basketscene.cpp:2837
 #, kde-format
@@ -821,7 +821,7 @@ msgid ""
 "Right click for more options"
 msgstr ""
 "Сгруппировать заметку с верхней\n"
-"Щёкните правой клавишей мыши для других вариантов"
+"Щёлкните правой клавишей мыши для других вариантов"
 
 #: src/basketscene.cpp:2855
 #, kde-format
@@ -1157,7 +1157,7 @@ msgstr "Вставить заметку из простого текста"
 msgid ""
 "Add a text note to the current basket without having to open the main window."
 msgstr ""
-"Вставить заметку из простого текста в выбраную корзину без необходимости "
+"Вставить заметку из простого текста в выбранную корзину без необходимости "
 "открытия главного окна."
 
 #: src/bnpview.cpp:257 src/settings.cpp:587
@@ -1171,7 +1171,8 @@ msgid ""
 "Add an image note to the current basket without having to open the main "
 "window."
 msgstr ""
-"Вставить рисунок в выбраную корзину без необходимости открытия главного окна."
+"Вставить рисунок в выбранную корзину без необходимости открытия главного "
+"окна."
 
 #: src/bnpview.cpp:263 src/settings.cpp:588
 #, kde-format
@@ -1183,7 +1184,7 @@ msgstr "Вставить ссылку"
 msgid ""
 "Add a link note to the current basket without having to open the main window."
 msgstr ""
-"Вставить ссылку в выбраную корзину без необходимости открытия главного окна."
+"Вставить ссылку в выбранную корзину без необходимости открытия главного окна."
 
 #: src/bnpview.cpp:269 src/settings.cpp:591
 #, kde-format
@@ -1196,7 +1197,7 @@ msgid ""
 "Add a color note to the current basket without having to open the main "
 "window."
 msgstr ""
-"Вставить цветную заметку в выбраную корзину без необходимости открытия "
+"Вставить цветную заметку в выбранную корзину без необходимости открытия "
 "главного окна."
 
 #: src/bnpview.cpp:275
@@ -1210,7 +1211,7 @@ msgid ""
 "Add a color note picked from one pixel on screen to the current basket "
 "without having to open the main window."
 msgstr ""
-"Выбрать цвет с любой точки экрана в выбраную корзину без необходимости "
+"Выбрать цвет с любой точки экрана в выбранную корзину без необходимости "
 "открытия главного окна."
 
 #: src/bnpview.cpp:282 src/settings.cpp:592
@@ -1224,7 +1225,7 @@ msgid ""
 "Grab a screen zone as an image in the current basket without having to open "
 "the main window."
 msgstr ""
-"Вставить снимок зоны экрана в выбраную корзину без необходимости открытия "
+"Вставить снимок зоны экрана в выбранную корзину без необходимости открытия "
 "главного окна."
 
 #: src/bnpview.cpp:290
@@ -1238,7 +1239,7 @@ msgid ""
 "Add a plain text note to the current basket without having to open the main "
 "window."
 msgstr ""
-"Вставить заметку из простого текста в выбраную корзину без необходимости "
+"Вставить заметку из простого текста в выбранную корзину без необходимости "
 "открытия главного окна."
 
 #: src/bnpview.cpp:301
@@ -1311,7 +1312,7 @@ msgstr "&Инвертировать выделение"
 #: src/bnpview.cpp:416
 #, kde-format
 msgid "Inverts the current selection of notes"
-msgstr "Уберает выделение с выделенных заметок, выделяет невыделенные заметки"
+msgstr "Убирает выделение с выделенных заметок, выделяет невыделенные заметки"
 
 #: src/bnpview.cpp:419
 #, kde-format
@@ -1422,7 +1423,7 @@ msgstr "Загрузить из файла..."
 #: src/bnpview.cpp:569
 #, kde-format
 msgid "C&olor from Screen"
-msgstr "Взять цвет c точки экрана"
+msgstr "Взять цвет с точки экрана"
 
 #: src/bnpview.cpp:574
 #, kde-format
@@ -1604,7 +1605,7 @@ msgstr "%1, %2, %3"
 #: src/bnpview.cpp:1718
 #, kde-format
 msgid "The plain text notes have been converted to rich text."
-msgstr "Заметки с обычным текстом конвертированны в текст с форматированием."
+msgstr "Заметки с обычным текстом конвертированы в текст с форматированием."
 
 #: src/bnpview.cpp:1718 src/bnpview.cpp:1720
 #, kde-format
@@ -1939,7 +1940,7 @@ msgstr "При наведении курсора мыши"
 #: src/linklabel.cpp:619
 #, kde-format
 msgid "When mouse is outside"
-msgstr "При курсоре мыши выведеном вне"
+msgstr "При курсоре мыши выведенном вне"
 
 #: src/linklabel.cpp:621
 #, kde-format
@@ -2009,7 +2010,7 @@ msgstr ""
 "<p>Это нормально. Есть разные виды заметок.<br>Эта настройка влияет только "
 "на заметки содержащие файлы и ссылки на локальные ресурсы.<br>Картинки "
 "которые вы видите - заметки содержащие рисунок.<br>Когда файлы бросаются в "
-"корзины, %1 самостоятельно распознаёт тип файла и выберает способ его "
+"корзины, %1 самостоятельно распознаёт тип файла и выбирает способ его "
 "изображения.<br>Когда распознаётся рисунок или текст, создаются заметки "
 "содержащие копию этого рисунка или текста.<br>Те файлы которые %2 не может "
 "\"понять\"становятся заметкой содержащей ссылку к файлу и отображает его в "
@@ -2129,7 +2130,7 @@ msgid ""
 "group of baskets to export together (to eg. email them to people).</li></ul>"
 msgstr ""
 "<p>Настоятельно рекомендуется создавать иерархии с помощью дочерних корзин. "
-"Варианты группировки иерархий:</p><ul><li>по топикам;</li><li>по проэктам;</"
+"Варианты группировки иерархий:</p><ul><li>по топикам;</li><li>по проектам;</"
 "li><li>с целью имитации структуры книги в виде разделов и параграфов;</"
 "li><li>по способам обработки (пр.: \"Отослать всем на листе\").</li></ul>"
 
@@ -2246,7 +2247,7 @@ msgstr "Правка цвета"
 #: src/notecontent.cpp:639
 #, kde-format
 msgid "Edit this unknown object"
-msgstr "Правка неизвестного обьекта"
+msgstr "Правка неизвестного объекта"
 
 #: src/notecontent.cpp:1001
 #, kde-format
@@ -2351,7 +2352,7 @@ msgstr "Открыть рисунки в:"
 #: src/notecontent.cpp:1297
 #, kde-format
 msgid "Click for full size view"
-msgstr "Щёлните мышью для полного размера"
+msgstr "Щёлкните мышью для полного размера"
 
 #: src/notecontent.cpp:1384
 #, kde-format
@@ -2683,7 +2684,7 @@ msgstr "Примечание по изменению ссылки к прило�
 #: src/noteedit.cpp:969
 #, kde-format
 msgid "Choose a command to run:"
-msgstr "Выберите комманду для запуска:"
+msgstr "Выберите команду для запуска:"
 
 #: src/noteedit.cpp:970
 #, kde-format
@@ -2984,7 +2985,7 @@ msgstr ""
 "новую.<br>Щёлкните <b>слева</b> от значка вставки для <b>вставки</b> заметки."
 "<br>Щёлкните <b>справа</b> от значка вставки для <b>группировки</b> новой "
 "заметки с заметкой <b>выше или ниже</b> новой. Вертикальное (относительно "
-"разделительной полосы) расположене курсора мыши определяет с которой из "
+"разделительной полосы) расположение курсора мыши определяет с которой из "
 "заметок произойдёт группировка.</p>"
 
 #: src/settings.cpp:585
@@ -3700,7 +3701,7 @@ msgid ""
 "In the example above, the tag of the top note is only exported on the first "
 "line, while the tag of the bottom note is exported on every line of the note."
 msgstr ""
-"Когда заметка имеет много строк, метка первой строки вставляетя как "
+"Когда заметка имеет много строк, метка первой строки вставляется как "
 "словесный эквивалент в начало первой строки, а метка в последней заметке в "
 "каждую последующую строку."
 
@@ -3760,7 +3761,7 @@ msgstr "Новая метка"
 #: src/tagsedit.ui:31
 #, kde-format
 msgid "New St&ate"
-msgstr "Новое cостояние метки"
+msgstr "Новое состояние метки"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, moveUp)
 #: src/tagsedit.ui:55
