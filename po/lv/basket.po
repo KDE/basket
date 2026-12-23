@@ -1,0 +1,3921 @@
+# Latvian translation for basket.
+# This file is distributed under the same license as the basket package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: basket\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-14 00:46+0000\n"
+"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: devtools/weaver/main.cpp:18
+#, kde-format
+msgid "basketweaver"
+msgstr "basketweaver"
+
+#: devtools/weaver/main.cpp:19
+#, kde-format
+msgid "Encodes and decodes .baskets files"
+msgstr "Kodē un atkodē .baskets datnes"
+
+#: devtools/weaver/main.cpp:28
+#, kde-format
+msgid "Destination directory. Optional."
+msgstr "Galamērķa mape. Neobligāts."
+
+#: devtools/weaver/main.cpp:33
+#, kde-format
+msgid ""
+"Use the <image> as preview image for a .baskets file. Must be a .png file."
+msgstr ""
+"Izmantot <image> kā .baskets datnes priekšskatījuma attēlu. Jābūt .png "
+"datnei."
+
+#: devtools/weaver/main.cpp:38
+#, kde-format
+msgid "Decodes the <file>. Cannot be used together with --weave."
+msgstr "Atkodē <file>. Nevar izmantot kopā ar --weave."
+
+#: devtools/weaver/main.cpp:43
+#, kde-format
+msgid "Encodes the <directory>. Cannot be used together with --unweave."
+msgstr "Kodē <directory>. Nevar izmantot kopā ar --unweave."
+
+#: devtools/weaver/main.cpp:48
+#, kde-format
+msgid ""
+"This optional value will be used to label the new content within the "
+"optionally given output directory"
+msgstr ""
+"Šī neobligātā vērtība tiks izmantota jaunā satura nosaukšanai pēc izvēles "
+"norādītajā izvades mapē"
+
+#: devtools/weaver/main.cpp:52
+#, kde-format
+msgid "Overwrite existing files."
+msgstr "Pārrakstīt esošās datnes."
+
+#: devtools/weaver/weaver.cpp:44
+#, kde-format
+msgid "You need to provide at least one --weave/-w or --unweave/-u option"
+msgstr "Jānorāda vismaz viena opcija --weave/-w vai --unweave/-u"
+
+#: devtools/weaver/weaver.cpp:49
+#, kde-format
+msgid "You cannot use --weave/-w and --unweave/-u options in conjunction."
+msgstr "Opcijas --weave/-w un --unweave/-u nevar izmantot kopā."
+
+#: devtools/weaver/weaver.cpp:55
+#, kde-format
+msgid ""
+"Multiple --weave/-w or --unweave/-u input options found. All but the first "
+"input are going to be ignored."
+msgstr ""
+"Atrastas vairākas ievades opcijas --weave/-w vai --unweave/-u. Visas, "
+"izņemot pirmo, tiks ignorētas."
+
+#: devtools/weaver/weaver.cpp:79
+#, kde-format
+msgid "The source seems to be an invalid .baskets file"
+msgstr "Avots izskatās pēc nederīgas .baskets datnes"
+
+#: devtools/weaver/weaver.cpp:86 devtools/weaver/weaver.cpp:127
+#, kde-format
+msgid "Output directory does not exist."
+msgstr "Izvades mape neeksistē."
+
+#: devtools/weaver/weaver.cpp:113
+#, kde-format
+msgid "The source seems to be invalid."
+msgstr "Avots izskatās nederīgs."
+
+#: devtools/weaver/weaver.cpp:280
+#, kde-format
+msgid "Could not open file."
+msgstr "Neizdevās atvērt datni."
+
+#: devtools/weaver/weaver.cpp:304 src/archive.cpp:267
+#, kde-format
+msgid "Failed to open a file resource."
+msgstr "Neizdevās atvērt datnes resursu."
+
+#: devtools/weaver/weaver.cpp:307 src/archive.cpp:270
+#, kde-format
+msgid "This file is not a basket archive."
+msgstr "Šī datne nav grozu arhīvs."
+
+#: devtools/weaver/weaver.cpp:310 src/archive.cpp:273
+#, kde-format
+msgid "This file is corrupted. It can not be opened."
+msgstr "Šī datne ir bojāta. To nevar atvērt."
+
+#: devtools/weaver/weaver.cpp:313
+#, kde-format
+msgid "The destination path already exists."
+msgstr "Galamērķa ceļš jau pastāv."
+
+#: devtools/weaver/weaver.cpp:316
+#, kde-format
+msgid "This file supplied file format is not supported"
+msgstr "Norādītās datnes formāts netiek atbalstīts"
+
+#: devtools/weaver/weaver.cpp:319
+#, kde-format
+msgid ""
+"This file was created with a more recent version of BasKet Note Pads. It "
+"might not be fully supported"
+msgstr ""
+"Šī datne ir izveidota ar jaunāku BasKet Note Pads versiju. Tā var nebūt "
+"pilnībā atbalstīta"
+
+#: src/aboutdata.cpp:16
+#, kde-format
+msgid ""
+"<p><b>Taking care of your ideas.</b></p><p>A note-taking application that "
+"makes it easy to record ideas as you think, and quickly find them later. "
+"Organizing your notes has never been so easy.</p>"
+msgstr ""
+"<p><b>Rūpējas par Jūsu idejām.</b></p><p>Piezīmju lietotne, kas ļauj viegli "
+"pierakstīt idejas, kamēr domājat, un vēlāk ātri tās atrast. Kārtot piezīmes "
+"vēl nekad nav bijis tik viegli.</p>"
+
+#: src/aboutdata.cpp:20
+#, kde-format
+msgid ""
+"Copyright © 2003–2007, Sébastien Laoût; Copyright © 2013–2019, Gleb Baryshev"
+msgstr ""
+"Autortiesības © 2003–2007, Sébastien Laoût; Autortiesības © 2013–2019, Gleb "
+"Baryshev"
+
+#: src/aboutdata.cpp:27
+#, kde-format
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: src/aboutdata.cpp:27 src/aboutdata.cpp:28
+#, kde-format
+msgid "Co-Maintainer"
+msgstr "Līdzuzturētājs"
+
+#: src/aboutdata.cpp:28
+#, kde-format
+msgid "Niccolò Venerandi"
+msgstr "Niccolò Venerandi"
+
+#: src/aboutdata.cpp:29
+#, kde-format
+msgid "OmegaPhil"
+msgstr "OmegaPhil"
+
+#: src/aboutdata.cpp:29
+#, kde-format
+msgid "Paste as plaintext option"
+msgstr "Opcija „Ielīmēt kā vienkāršu tekstu“"
+
+#: src/aboutdata.cpp:30
+#, kde-format
+msgid "Kelvie Wong"
+msgstr "Kelvie Wong"
+
+#: src/aboutdata.cpp:30
+#, kde-format
+msgid "Ex-Maintainer"
+msgstr "Bijušais uzturētājs"
+
+#: src/aboutdata.cpp:31
+#, kde-format
+msgid "Sébastien Laoût"
+msgstr "Sébastien Laoût"
+
+#: src/aboutdata.cpp:31
+#, kde-format
+msgid "Original Author"
+msgstr "Sākotnējais autors"
+
+#: src/aboutdata.cpp:32
+#, kde-format
+msgid "Petri Damstén"
+msgstr "Petri Damstén"
+
+#: src/aboutdata.cpp:32
+#, kde-format
+msgid "Basket encryption, Kontact integration, KnowIt importer"
+msgstr "Grozu šifrēšana, Kontact integrācija, KnowIt importētājs"
+
+#: src/aboutdata.cpp:33
+#, kde-format
+msgid "Alex Gontmakher"
+msgstr "Alex Gontmakher"
+
+#: src/aboutdata.cpp:34
+#, kde-format
+msgid ""
+"Baskets auto lock, save-status icon, HTML copy/paste, basket name tooltip, "
+"drop to basket name"
+msgstr ""
+"Grozu automātiska bloķēšana, saglabāšanas statusa ikona, HTML kopēšana/"
+"ielīmēšana, groza nosaukuma rīkpadoms, nomešana uz groza nosaukuma"
+
+#: src/aboutdata.cpp:36
+#, kde-format
+msgid "Marco Martin"
+msgstr "Marco Martin"
+
+#: src/aboutdata.cpp:36
+#, kde-format
+msgid "Original icon"
+msgstr "Sākotnējā ikona"
+
+#: src/aboutdata.cpp:46
+#, kde-format
+msgid "BasKet Note Pads"
+msgstr "BasKet Note Pads"
+
+#: src/archive.cpp:53 src/bnpview.cpp:1984
+#, kde-format
+msgid "Save as Basket Archive"
+msgstr "Saglabāt kā grozu arhīvu"
+
+#: src/archive.cpp:54
+#, kde-format
+msgid "Saving as basket archive. Please wait..."
+msgstr "Saglabā kā grozu arhīvu. Lūdzu, uzgaidiet..."
+
+#: src/archive.cpp:267 src/archive.cpp:270 src/archive.cpp:273
+#: src/archive.cpp:276 src/archive.cpp:283 src/archive.cpp:292
+#, kde-format
+msgid "Basket Archive Error"
+msgstr "Grozu arhīva kļūda"
+
+#: src/archive.cpp:276
+#, kde-format
+msgid "Extraction path already exists."
+msgstr "Izvilkšanas ceļš jau eksistē."
+
+#: src/archive.cpp:280
+#, kde-format
+msgid ""
+"This file was created with a recent version of %1.Please upgrade to a newer "
+"version to be able to open that file."
+msgstr ""
+"Šī datne ir izveidota ar jaunāku %1 versiju. Lūdzu, atjauniniet uz jaunāku "
+"versiju, lai varētu atvērt šo datni."
+
+#: src/archive.cpp:287
+#, kde-format
+msgid ""
+"This file was created with a recent version of %1. It can be opened but not "
+"every information will be available to you. For instance, some notes may be "
+"missing because they are of a type only available in new versions. When "
+"saving the file back, consider to save it to another file, to preserve the "
+"original one."
+msgstr ""
+"Šī datne ir izveidota ar jaunāku %1 versiju. To var atvērt, bet ne visa "
+"informācija būs pieejama. Piemēram, dažu piezīmju var trūkt, jo to tips ir "
+"pieejams tikai jaunākās versijās. Saglabājot datni, apsveriet iespēju "
+"saglabāt to citā datnē, lai saglabātu oriģinālu."
+
+#: src/backup.cpp:53
+#, kde-format
+msgid "Backup & Restore"
+msgstr "Dublēšana un atjaunošana"
+
+#: src/backup.cpp:70
+#, kde-format
+msgid "Save Folder"
+msgstr "Saglabāšanas mape"
+
+#: src/backup.cpp:76
+#, kde-format
+msgid "Your baskets are currently stored in that folder:<br><b>%1</b>"
+msgstr "Jūsu grozi pašlaik tiek glabāti šajā mapē:<br><b>%1</b>"
+
+#: src/backup.cpp:83
+#, kde-format
+msgid "&Move to Another Folder..."
+msgstr "&Pārvietot uz citu mapi..."
+
+#: src/backup.cpp:84
+#, kde-format
+msgid "&Use Another Existing Folder..."
+msgstr "&Izmantot citu esošu mapi..."
+
+#: src/backup.cpp:86
+#, kde-format
+msgid "Why to do that?"
+msgstr "Kāpēc to darīt?"
+
+#: src/backup.cpp:87
+#, kde-format
+msgid ""
+"<p>You can move the folder where %1 store your baskets to:</p><ul><li>Store "
+"your baskets in a visible place in your home folder, like ~/Notes or ~/"
+"Baskets, so you can manually backup them when you want.</li><li>Store your "
+"baskets on a server to share them between two computers.<br>In this case, "
+"mount the shared-folder to the local file system and ask %1 to use that "
+"mount point.<br>Warning: you should not run %1 at the same time on both "
+"computers, or you risk to loss data while the two applications are desynced."
+"</li></ul><p>Please remember that you should not change the content of that "
+"folder manually (eg. adding a file in a basket folder will not add that file "
+"to the basket).</p>"
+msgstr ""
+"<p>Mapi, kurā %1 glabā Jūsu grozus, var pārvietot, lai:</p><ul><li>Glabātu "
+"grozus redzamā vietā mājas mapē, piemēram, ~/Notes vai ~/Baskets, lai varētu "
+"tos pašrocīgi dublēt, kad vēlaties.</li><li>Glabātu grozus serverī, lai tos "
+"koplietotu starp diviem datoriem.<br>Šajā gadījumā piemontējiet koplietoto "
+"mapi lokālajā datņu sistēmā un norādiet %1 izmantot šo piemontēšanas punktu."
+"<br>Brīdinājums: nedarbiniet %1 vienlaikus abos datoros, citādi, kamēr abas "
+"lietotnes nav sinhronizētas, riskējat zaudēt datus.</li></ul><p>Lūdzu, "
+"atcerieties, ka šīs mapes saturu nevajadzētu mainīt pašrocīgi (piem., "
+"pievienojot datni groza mapē, tā netiks pievienota grozam).</p>"
+
+#: src/backup.cpp:103
+#, kde-format
+msgid "Backups"
+msgstr "Dublējumi"
+
+#: src/backup.cpp:114
+#, kde-format
+msgid "&Backup..."
+msgstr "&Dublēt..."
+
+#: src/backup.cpp:115
+#, kde-format
+msgid "&Restore a Backup..."
+msgstr "&Atjaunot no dublējuma..."
+
+#: src/backup.cpp:138
+#, kde-format
+msgid "Last backup: never"
+msgstr "Pēdējais dublējums: nekad"
+
+#: src/backup.cpp:140
+#, kde-format
+msgid "Last backup: %1"
+msgstr "Pēdējais dublējums: %1"
+
+#: src/backup.cpp:148 src/backup.cpp:179
+#, kde-format
+msgid "Choose a Folder Where to Move Baskets"
+msgstr "Izvēlieties mapi, uz kuru pārvietot grozus"
+
+#: src/backup.cpp:160
+#, kde-format
+msgid "The folder <b>%1</b> is not empty. Do you want to overwrite it?"
+msgstr "Mape <b>%1</b> nav tukša. Vai vēlaties to pārrakstīt?"
+
+#: src/backup.cpp:161
+#, kde-format
+msgid "Overwrite Folder?"
+msgstr "Pārrakstīt mapi?"
+
+#: src/backup.cpp:162 src/bnpview.cpp:1993 src/htmlexporter.cpp:70
+#, kde-format
+msgid "&Overwrite"
+msgstr "&Pārrakstīt"
+
+#: src/backup.cpp:172
+#, kde-format
+msgid ""
+"Your baskets have been successfully moved to <b>%1</b>. %2 is going to be "
+"restarted to take this change into account."
+msgstr ""
+"Jūsu grozi ir veiksmīgi pārvietoti uz <b>%1</b>. %2 tiks pārstartēta, lai "
+"izmaiņas stātos spēkā."
+
+#: src/backup.cpp:184
+#, kde-format
+msgid ""
+"Your basket save folder has been successfully changed to <b>%1</b>. %2 is "
+"going to be restarted to take this change into account."
+msgstr ""
+"Jūsu grozu saglabāšanas mape ir veiksmīgi nomainīta uz <b>%1</b>. %2 tiks "
+"pārstartēta, lai izmaiņas stātos spēkā."
+
+#: src/backup.cpp:196
+#, kde-format
+msgctxt "Backup filename (without extension), %1 is the date"
+msgid "Baskets_%1"
+msgstr "Grozi_%1"
+
+#: src/backup.cpp:201 src/backup.cpp:250
+#, kde-format
+msgid "Tar Archives Compressed by Gzip"
+msgstr "Ar Gzip saspiesti tar arhīvi"
+
+#: src/backup.cpp:203 src/backup.cpp:252 src/bnpview.cpp:1981
+#: src/bnpview.cpp:2028 src/htmlexporter.cpp:55
+#, kde-format
+msgid "All Files"
+msgstr "Visas datnes"
+
+#: src/backup.cpp:205 src/backup.cpp:213
+#, kde-format
+msgid "Backup Baskets"
+msgstr "Dublēt grozus"
+
+#: src/backup.cpp:214
+#, kde-format
+msgid "Backing up baskets. Please wait..."
+msgstr "Dublē grozus. Lūdzu, uzgaidiet..."
+
+#: src/backup.cpp:255 src/bnpview.cpp:2029
+#, kde-format
+msgid "Open Basket Archive"
+msgstr "Atvērt grozu arhīvu"
+
+#: src/backup.cpp:266
+#, kde-format
+msgid "README.txt"
+msgstr "README.txt"
+
+#: src/backup.cpp:270
+#, kde-format
+msgid ""
+"This is a safety copy of your baskets like they were before you started to "
+"restore the backup %1."
+msgstr ""
+"Šī ir Jūsu grozu drošības kopija tādā stāvoklī, kādā tie bija pirms "
+"dublējuma %1 atjaunošanas sākuma."
+
+#: src/backup.cpp:273
+#, kde-format
+msgid ""
+"If the restoration was a success and you restored what you wanted to "
+"restore, you can remove this folder."
+msgstr ""
+"Ja atjaunošana bija veiksmīga un atjaunojāt to, ko vēlējāties, šo mapi var "
+"izņemt."
+
+#: src/backup.cpp:274
+#, kde-format
+msgid ""
+"If something went wrong during the restoration process, you can re-use this "
+"folder to store your baskets and nothing will be lost."
+msgstr ""
+"Ja atjaunošanas laikā kaut kas nogāja greizi, šo mapi var atkal izmantot "
+"grozu glabāšanai, un nekas netiks zaudēts."
+
+#: src/backup.cpp:276
+#, kde-format
+msgid ""
+"Choose \"Basket\" -> \"Backup & Restore...\" -> \"Use Another Existing "
+"Folder...\" and select that folder."
+msgstr ""
+"Izvēlieties „Grozs“ -> „Dublēšana un atjaunošana...“ -> „Izmantot citu esošu "
+"mapi...“ un atlasiet šo mapi."
+
+#: src/backup.cpp:280
+#, kde-format
+msgid "Restoring <b>%1</b>. Please wait..."
+msgstr "Atjauno <b>%1</b>. Lūdzu, uzgaidiet..."
+
+#: src/backup.cpp:281
+#, kde-format
+msgid ""
+"If something goes wrong during the restoration process, read the file <b>%1</"
+"b>."
+msgstr "Ja atjaunošanas laikā kaut kas noiet greizi, izlasiet datni <b>%1</b>."
+
+#: src/backup.cpp:284
+#, kde-format
+msgid "Restore Baskets"
+msgstr "Atjaunot grozus"
+
+#: src/backup.cpp:317
+#, kde-format
+msgid ""
+"This archive is either not a backup of baskets or is corrupted. It cannot be "
+"imported. Your old baskets have been preserved instead."
+msgstr ""
+"Šis arhīvs nav grozu dublējums vai ir bojāts. To nevar importēt. Jūsu vecie "
+"grozi ir saglabāti."
+
+#: src/backup.cpp:318
+#, kde-format
+msgid "Restore Error"
+msgstr "Atjaunošanas kļūda"
+
+#: src/backup.cpp:327
+#, kde-format
+msgid ""
+"Your backup has been successfully restored to <b>%1</b>. %2 is going to be "
+"restarted to take this change into account."
+msgstr ""
+"Jūsu dublējums ir veiksmīgi atjaunots uz <b>%1</b>. %2 tiks pārstartēta, lai "
+"izmaiņas stātos spēkā."
+
+#: src/backup.cpp:365
+#, kde-format
+msgid "Restart"
+msgstr "Pārstartēt"
+
+#: src/backup.cpp:382
+#, kde-format
+msgctxt "Safety folder name before restoring a basket data archive"
+msgid "Baskets Before Restoration"
+msgstr "Grozi pirms atjaunošanas"
+
+#: src/backup.cpp:389
+#, kde-format
+msgctxt "Safety folder name before restoring a basket data archive"
+msgid "Baskets Before Restoration (%1)"
+msgstr "Grozi pirms atjaunošanas (%1)"
+
+#: src/basketfactory.cpp:53
+#, kde-format
+msgid "Sorry, but the folder creation for this new basket has failed."
+msgstr "Atvainojiet, bet neizdevās izveidot mapi jaunajam grozam."
+
+#: src/basketfactory.cpp:53 src/basketfactory.cpp:86 src/basketfactory.cpp:107
+#, kde-format
+msgid "Basket Creation Failed"
+msgstr "Groza izveide neizdevās"
+
+#: src/basketfactory.cpp:86
+#, kde-format
+msgid "Sorry, but the template copying for this new basket has failed."
+msgstr "Atvainojiet, bet neizdevās nokopēt veidni jaunajam grozam."
+
+#: src/basketfactory.cpp:107
+#, kde-format
+msgid "Sorry, but the template customization for this new basket has failed."
+msgstr "Atvainojiet, bet neizdevās pielāgot veidni jaunajam grozam."
+
+#: src/basketlistview.cpp:582
+#, kde-format
+msgid "%1+%2+"
+msgstr "%1+%2+"
+
+#: src/basketlistview.cpp:584
+#, kde-format
+msgid "%1+"
+msgstr "%1+"
+
+#: src/basketlistview.cpp:587
+#, kde-format
+msgid "%1+%2"
+msgstr "%1+%2"
+
+#: src/basketproperties.cpp:109
+#, kde-format
+msgid ""
+"<p><strong>Easily Remember your Shortcuts</strong>:<br>With the first "
+"option, giving the basket a shortcut of the form <strong>Alt+Letter</strong> "
+"will underline that letter in the basket tree.<br>For instance, if you are "
+"assigning the shortcut <i>Alt+T</i> to a basket named <i>Tips</i>, the "
+"basket will be displayed as <i><u>T</u>ips</i> in the tree. It helps you "
+"visualize the shortcuts to remember them more quickly.</p><p><strong>Local "
+"vs Global</strong>:<br>The first option allows you to show the basket while "
+"the main window is active. Global shortcuts are valid from anywhere, even if "
+"the window is hidden.</p><p><strong>Show vs Switch</strong>:<br>The last "
+"option makes this basket the current one without opening the main window. It "
+"is useful in addition to the configurable global shortcuts, eg. to paste the "
+"clipboard or the selection into the current basket from anywhere.</p>"
+msgstr ""
+"<p><strong>Viegli atcerieties saīsnes</strong>:<br>Ar pirmo opciju, "
+"piešķirot grozam saīsni formā <strong>Alt+burts</strong>, grozu kokā šis "
+"burts tiks pasvītrots.<br>Piemēram, ja grozam ar nosaukumu <i>Padomi</i> "
+"piešķirat saīsni <i>Alt+P</i>, kokā grozs tiks parādīts kā <i><u>P</u>adomi</"
+"i>. Tas palīdz saīsnes uztvert vizuāli un ātrāk tās iegaumēt.</"
+"p><p><strong>Lokālās un globālās</strong>:<br>Pirmā opcija ļauj parādīt "
+"grozu, kamēr galvenais logs ir aktīvs. Globālās saīsnes darbojas jebkur, pat "
+"ja logs ir paslēpts.</p><p><strong>Parādīt vai pārslēgties</strong>:"
+"<br>Pēdējā opcija padara šo grozu par pašreizējo, neatverot galveno logu. "
+"Tas noder papildus konfigurējamajām globālajām saīsnēm, piem., lai no "
+"jebkuras vietas ielīmētu starpliktuvi vai atlasi pašreizējā grozā.</p>"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, BasketPropertiesUi)
+#: src/basketproperties.ui:14
+#, kde-format
+msgid "Basket Properties"
+msgstr "Groza īpašības"
+
+#. i18n: ectx: property (toolTip), widget (KIconButton, icon)
+#: src/basketproperties.ui:25 src/newbasketdialog.cpp:113
+#, kde-format
+msgid "Icon"
+msgstr "Ikona"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, name)
+#: src/basketproperties.ui:35 src/kgpgme.cpp:65 src/newbasketdialog.cpp:118
+#, kde-format
+msgid "Name"
+msgstr "Nosaukums"
+
+#. i18n: ectx: property (title), widget (QGroupBox, dispositionGroup)
+#: src/basketproperties.ui:44
+#, kde-format
+msgid "Disposition"
+msgstr "Izkārtojums"
+
+#. i18n: ectx: property (text), widget (QRadioButton, columnForm)
+#: src/basketproperties.ui:50
+#, kde-format
+msgid "Col&umns:"
+msgstr "Kol&onnas:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, freeForm)
+#: src/basketproperties.ui:57
+#, kde-format
+msgid "&Free-form"
+msgstr "&Brīva forma"
+
+#. i18n: ectx: property (text), widget (QRadioButton, mindMap)
+#: src/basketproperties.ui:90
+#, kde-format
+msgid "&Mind map"
+msgstr "&Domu karte"
+
+#. i18n: ectx: property (title), widget (QGroupBox, appearanceGroup)
+#: src/basketproperties.ui:100 src/settings.cpp:505 src/tagsedit.cpp:901
+#, kde-format
+msgid "Appearance"
+msgstr "Izskats"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, backgroundImage)
+#: src/basketproperties.ui:125
+#, kde-format
+msgid "(None)"
+msgstr "(Nav)"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/basketproperties.ui:133
+#, kde-format
+msgid "Background &image:"
+msgstr "Fona &attēls:"
+
+#. i18n: ectx: property (text), widget (QLabel, bgColorLbl)
+#: src/basketproperties.ui:143
+#, kde-format
+msgid "&Background color:"
+msgstr "&Fona krāsa:"
+
+#. i18n: ectx: property (text), widget (QLabel, txtColorLbl)
+#: src/basketproperties.ui:153
+#, kde-format
+msgid "&Text color:"
+msgstr "&Teksta krāsa:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, shortcutGroup)
+#: src/basketproperties.ui:172
+#, kde-format
+msgid "Keyboard Shortcut"
+msgstr "Tastatūras saīsne"
+
+#. i18n: ectx: property (text), widget (HelpLabel, helpLabel)
+#: src/basketproperties.ui:195
+#, kde-format
+msgid "Learn some tips..."
+msgstr "Uzzināt dažus padomus..."
+
+#. i18n: ectx: property (text), widget (QRadioButton, showBasket)
+#: src/basketproperties.ui:206
+#, kde-format
+msgid "S&how this basket"
+msgstr "Pa&rādīt šo grozu"
+
+#. i18n: ectx: property (text), widget (QRadioButton, globalButton)
+#: src/basketproperties.ui:213
+#, kde-format
+msgid "Show this basket (&global shortcut)"
+msgstr "Parādīt šo grozu (&globāla saīsne)"
+
+#. i18n: ectx: property (text), widget (QRadioButton, switchButton)
+#: src/basketproperties.ui:220
+#, kde-format
+msgid "S&witch to this basket (global shortcut)"
+msgstr "Pār&slēgties uz šo grozu (globāla saīsne)"
+
+#: src/basketscene.cpp:310
+#, kde-format
+msgid "The new note does not match the filter and is hidden."
+msgstr "Jaunā piezīme neatbilst filtram un ir paslēpta."
+
+#: src/basketscene.cpp:312
+#, kde-format
+msgid "A new note does not match the filter and is hidden."
+msgstr "Kāda jauna piezīme neatbilst filtram un ir paslēpta."
+
+#: src/basketscene.cpp:314
+#, kde-format
+msgid "Some new notes do not match the filter and are hidden."
+msgstr "Dažas jaunas piezīmes neatbilst filtram un ir paslēptas."
+
+#: src/basketscene.cpp:316
+#, kde-format
+msgid "The new notes do not match the filter and are hidden."
+msgstr "Jaunās piezīmes neatbilst filtram un ir paslēptas."
+
+#: src/basketscene.cpp:1472
+#, kde-format
+msgctxt "Verb (for the 'insert' menu)"
+msgid "Group"
+msgstr "Grupēt"
+
+#: src/basketscene.cpp:1474
+#, kde-format
+msgctxt "Verb (for the 'insert' menu)"
+msgid "Insert"
+msgstr "Ievietot"
+
+#: src/basketscene.cpp:2327
+#, kde-format
+msgid ""
+"This message should never appear. If it does, this program is buggy! Please "
+"report the bug to the developer."
+msgstr ""
+"Šim ziņojumam nekad nevajadzētu parādīties. Ja tas parādās, programmā ir "
+"kļūda! Lūdzu, ziņojiet par kļūdu izstrādātājam."
+
+#: src/basketscene.cpp:2778 src/basketscene.cpp:2831 src/basketscene.cpp:2840
+#, kde-format
+msgid ""
+"Insert note here\n"
+"Right click for more options"
+msgstr ""
+"Ievietot piezīmi šeit\n"
+"Vairāk opciju — ar labo klikšķi"
+
+#: src/basketscene.cpp:2797
+#, kde-format
+msgid "Resize those columns"
+msgstr "Mainīt šo kolonnu izmēru"
+
+#: src/basketscene.cpp:2797
+#, kde-format
+msgid "Resize this group"
+msgstr "Mainīt šīs grupas izmēru"
+
+#: src/basketscene.cpp:2797
+#, kde-format
+msgid "Resize this note"
+msgstr "Mainīt šīs piezīmes izmēru"
+
+#: src/basketscene.cpp:2800
+#, kde-format
+msgid "Select or move this note"
+msgstr "Atlasīt vai pārvietot šo piezīmi"
+
+#: src/basketscene.cpp:2803
+#, kde-format
+msgid "Select or move this group"
+msgstr "Atlasīt vai pārvietot šo grupu"
+
+#: src/basketscene.cpp:2806
+#, kde-format
+msgid "Assign or remove tags from this note"
+msgstr "Piešķirt šai piezīmei birkas vai noņemt tās"
+
+#: src/basketscene.cpp:2814
+#, kde-format
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: src/basketscene.cpp:2816
+#, kde-format
+msgid "<b>Assigned Tags</b>: %1"
+msgstr "<b>Piešķirtās birkas</b>: %1"
+
+#: src/basketscene.cpp:2823
+#, kde-format
+msgid "Expand this group"
+msgstr "Izvērst šo grupu"
+
+#: src/basketscene.cpp:2823
+#, kde-format
+msgid "Collapse this group"
+msgstr "Sakļaut šo grupu"
+
+#: src/basketscene.cpp:2834
+#, kde-format
+msgid ""
+"Group note with the one below\n"
+"Right click for more options"
+msgstr ""
+"Grupēt piezīmi ar zemāk esošo\n"
+"Vairāk opciju — ar labo klikšķi"
+
+#: src/basketscene.cpp:2837
+#, kde-format
+msgid ""
+"Group note with the one above\n"
+"Right click for more options"
+msgstr ""
+"Grupēt piezīmi ar augstāk esošo\n"
+"Vairāk opciju — ar labo klikšķi"
+
+#: src/basketscene.cpp:2855
+#, kde-format
+msgid "Added"
+msgstr "Pievienota"
+
+#: src/basketscene.cpp:2855
+#, kde-format
+msgid "Last Modification"
+msgstr "Pēdējās izmaiņas"
+
+#: src/basketscene.cpp:2860
+#, kde-format
+msgctxt "of the form 'key: value'"
+msgid "<b>%1</b>: %2"
+msgstr "<b>%1</b>: %2"
+
+#: src/basketscene.cpp:2864
+#, kde-format
+msgid "Click on the right to group instead of insert"
+msgstr "Noklikšķiniet labajā pusē, lai grupētu, nevis ievietotu"
+
+#: src/basketscene.cpp:2866
+#, kde-format
+msgid "Click on the left to insert instead of group"
+msgstr "Noklikšķiniet kreisajā pusē, lai ievietotu, nevis grupētu"
+
+#: src/basketscene.cpp:3044
+#, kde-format
+msgid "&Unlock"
+msgstr "&Atslēgt"
+
+#: src/basketscene.cpp:3049
+#, kde-format
+msgid "Password protected basket."
+msgstr "Ar paroli aizsargāts grozs."
+
+#: src/basketscene.cpp:3051
+#, kde-format
+msgid "Press Unlock to access it."
+msgstr "Lai tam piekļūtu, nospiediet „Atslēgt“."
+
+#: src/basketscene.cpp:3053
+#, kde-format
+msgid "Encryption is not supported by<br/>this version of %1."
+msgstr "Šī %1 versija<br/>neatbalsta šifrēšanu."
+
+#: src/basketscene.cpp:3065
+#, kde-format
+msgid ""
+"To make baskets stay unlocked, change the automatic<br>locking duration in "
+"the application settings."
+msgstr ""
+"Lai grozi paliktu atslēgti, lietotnes iestatījumos<br>mainiet automātiskās "
+"slēgšanas ilgumu."
+
+#: src/basketscene.cpp:3092 src/basketstatusbar.cpp:88 src/bnpview.cpp:1576
+#, kde-format
+msgid "Loading..."
+msgstr "Ielādē..."
+
+#: src/basketscene.cpp:3260 src/basketscene.cpp:3302
+#, kde-format
+msgid "&Remove"
+msgstr "&Noņemt"
+
+#: src/basketscene.cpp:3263 src/basketscene.cpp:3306 src/bnpview.cpp:2413
+#, kde-format
+msgid "&Customize..."
+msgstr "&Pielāgot..."
+
+#: src/basketscene.cpp:3269 src/basketscene.cpp:3312
+#, kde-format
+msgid "&Filter by this Tag"
+msgstr "&Filtrēt pēc šīs birkas"
+
+#: src/basketscene.cpp:3315
+#, kde-format
+msgid "Filter by this &State"
+msgstr "Filtrēt pēc šī &stāvokļa"
+
+#: src/basketscene.cpp:3400
+#, kde-format
+msgid "Tags"
+msgstr "Birkas"
+
+#: src/basketscene.cpp:3995
+#, kde-format
+msgid "<qt>Do you really want to delete this note?</qt>"
+msgid_plural "<qt>Do you really want to delete these <b>%1</b> notes?</qt>"
+msgstr[0] "<qt>Vai tiešām vēlaties dzēst <b>%1</b> piezīmi?</qt>"
+msgstr[1] "<qt>Vai tiešām vēlaties dzēst šīs <b>%1</b> piezīmes?</qt>"
+msgstr[2] "<qt>Vai tiešām vēlaties dzēst šīs <b>%1</b> piezīmes?</qt>"
+
+#: src/basketscene.cpp:3996
+#, kde-format
+msgid "Delete Note"
+msgid_plural "Delete Notes"
+msgstr[0] "Dzēst piezīmi"
+msgstr[1] "Dzēst piezīmes"
+msgstr[2] "Dzēst piezīmes"
+
+#: src/basketscene.cpp:4095
+#, kde-format
+msgid "Copied note to clipboard."
+msgid_plural "Copied notes to clipboard."
+msgstr[0] "Piezīme nokopēta starpliktuvē."
+msgstr[1] "Piezīmes nokopētas starpliktuvē."
+msgstr[2] "Piezīmes nokopētas starpliktuvē."
+
+#: src/basketscene.cpp:4098
+#, kde-format
+msgid "Cut note to clipboard."
+msgid_plural "Cut notes to clipboard."
+msgstr[0] "Piezīme izgriezta starpliktuvē."
+msgstr[1] "Piezīmes izgrieztas starpliktuvē."
+msgstr[2] "Piezīmes izgrieztas starpliktuvē."
+
+#: src/basketscene.cpp:4101
+#, kde-format
+msgid "Copied note to selection."
+msgid_plural "Copied notes to selection."
+msgstr[0] "Piezīme nokopēta atlasē."
+msgstr[1] "Piezīmes nokopētas atlasē."
+msgstr[2] "Piezīmes nokopētas atlasē."
+
+#: src/basketscene.cpp:4165 src/basketscene.cpp:4240
+#, kde-format
+msgid "Unable to open this note."
+msgstr "Neizdevās atvērt šo piezīmi."
+
+#. i18n: ectx: Menu (edit)
+#: src/basketscene.cpp:4167 src/basketui.rc:40
+#, kde-format
+msgid "&Edit"
+msgstr "&Rediģēt"
+
+#: src/basketscene.cpp:4203
+#, kde-format
+msgid "You are not authorized to open this file."
+msgstr "Jums nav atļaujas atvērt šo datni."
+
+#: src/basketscene.cpp:4261
+#, kde-format
+msgid "Save to File"
+msgstr "Saglabāt datnē"
+
+#: src/basketstatusbar.cpp:105
+#, kde-format
+msgid "Shows if there are changes that have not yet been saved."
+msgstr "Rāda, vai ir vēl nesaglabātas izmaiņas."
+
+#: src/basketstatusbar.cpp:136
+#, kde-format
+msgid "Ctrl+drop: copy, Shift+drop: move, Shift+Ctrl+drop: link."
+msgstr ""
+"Ctrl+nomešana: kopēt, Shift+nomešana: pārvietot, Shift+Ctrl+nomešana: saite."
+
+#: src/basketstatusbar.cpp:159
+#, kde-format
+msgid "<p>This basket is <b>locked</b>.<br>Click to unlock it.</p>"
+msgstr "<p>Šis grozs ir <b>slēgts</b>.<br>Noklikšķiniet, lai to atslēgtu.</p>"
+
+#: src/basketstatusbar.cpp:162
+#, kde-format
+msgid "<p>This basket is <b>unlocked</b>.<br>Click to lock it.</p>"
+msgstr "<p>Šis grozs ir <b>atslēgts</b>.<br>Noklikšķiniet, lai to slēgtu.</p>"
+
+#. i18n: ectx: Menu (basket)
+#: src/basketui.rc:6
+#, kde-format
+msgid "&Basket"
+msgstr "&Grozs"
+
+#. i18n: ectx: Menu
+#: src/basketui.rc:11 src/basketui.rc:169
+#, kde-format
+msgid "&Export"
+msgstr "&Eksportēt"
+
+#. i18n: ectx: Menu
+#: src/basketui.rc:16 src/basketui.rc:174
+#, kde-format
+msgid "&Sort"
+msgstr "&Kārtot"
+
+#. i18n: ectx: Menu (fileimport)
+#. i18n: ectx: Menu
+#: src/basketui.rc:28 src/basketui.rc:186 src/basketui.rc:197
+#, kde-format
+msgid "&Import"
+msgstr "&Importēt"
+
+#. i18n: ectx: Menu (go)
+#: src/basketui.rc:55
+#, kde-format
+msgid "&Go"
+msgstr "&Doties"
+
+#. i18n: ectx: Menu (note)
+#: src/basketui.rc:62
+#, kde-format
+msgid "&Note"
+msgstr "&Piezīme"
+
+#. i18n: ectx: Menu (tags)
+#: src/basketui.rc:78
+#, kde-format
+msgid "&Tags"
+msgstr "&Birkas"
+
+#. i18n: ectx: Menu (insert)
+#: src/basketui.rc:81
+#, kde-format
+msgid "&Insert"
+msgstr "&Ievietot"
+
+#. i18n: ectx: Menu (settings)
+#: src/basketui.rc:97
+#, kde-format
+msgid "&Settings"
+msgstr "Ie&statījumi"
+
+#. i18n: ectx: Menu (help)
+#: src/basketui.rc:108
+#, kde-format
+msgid "&Help"
+msgstr "&Palīdzība"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: src/basketui.rc:122
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Galvenā rīkjosla"
+
+#. i18n: ectx: ToolBar (richTextEditToolBar)
+#: src/basketui.rc:140
+#, kde-format
+msgid "Text Formatting Toolbar"
+msgstr "Teksta formatēšanas rīkjosla"
+
+#: src/bnpview.cpp:167 src/bnpview.cpp:1214
+#, kde-format
+msgid "General"
+msgstr "Vispārīgi"
+
+#: src/bnpview.cpp:217
+#, kde-format
+msgid "Paste clipboard contents in current basket"
+msgstr "Ielīmēt starpliktuves saturu pašreizējā grozā"
+
+#: src/bnpview.cpp:219
+#, kde-format
+msgid ""
+"Allows you to paste clipboard contents in the current basket without having "
+"to open the main window."
+msgstr ""
+"Ļauj ielīmēt starpliktuves saturu pašreizējā grozā, neatverot galveno logu."
+
+#: src/bnpview.cpp:224
+#, kde-format
+msgid "Paste selection in current basket"
+msgstr "Ielīmēt atlasi pašreizējā grozā"
+
+#: src/bnpview.cpp:226
+#, kde-format
+msgid ""
+"Allows you to paste clipboard selection in the current basket without having "
+"to open the main window."
+msgstr ""
+"Ļauj ielīmēt starpliktuves atlasi pašreizējā grozā, neatverot galveno logu."
+
+#: src/bnpview.cpp:231
+#, kde-format
+msgid "Create a new basket"
+msgstr "Izveidot jaunu grozu"
+
+#: src/bnpview.cpp:233
+#, kde-format
+msgid ""
+"Allows you to create a new basket without having to open the main window "
+"(you then can use the other global shortcuts to add a note, paste clipboard "
+"or paste selection in this new basket)."
+msgstr ""
+"Ļauj izveidot jaunu grozu, neatverot galveno logu (pēc tam ar citām "
+"globālajām saīsnēm var pievienot piezīmi, ielīmēt starpliktuvi vai atlasi "
+"šajā jaunajā grozā)."
+
+#: src/bnpview.cpp:238
+#, kde-format
+msgid "Go to previous basket"
+msgstr "Pāriet uz iepriekšējo grozu"
+
+#: src/bnpview.cpp:240
+#, kde-format
+msgid ""
+"Allows you to change current basket to the previous one without having to "
+"open the main window."
+msgstr "Ļauj nomainīt pašreizējo grozu uz iepriekšējo, neatverot galveno logu."
+
+#: src/bnpview.cpp:244
+#, kde-format
+msgid "Go to next basket"
+msgstr "Pāriet uz nākamo grozu"
+
+#: src/bnpview.cpp:246
+#, kde-format
+msgid ""
+"Allows you to change current basket to the next one without having to open "
+"the main window."
+msgstr "Ļauj nomainīt pašreizējo grozu uz nākamo, neatverot galveno logu."
+
+#: src/bnpview.cpp:250
+#, kde-format
+msgid "Insert text note"
+msgstr "Ievietot teksta piezīmi"
+
+#: src/bnpview.cpp:252
+#, kde-format
+msgid ""
+"Add a text note to the current basket without having to open the main window."
+msgstr "Pievienot pašreizējam grozam teksta piezīmi, neatverot galveno logu."
+
+#: src/bnpview.cpp:257 src/settings.cpp:587
+#, kde-format
+msgid "Insert image note"
+msgstr "Ievietot attēla piezīmi"
+
+#: src/bnpview.cpp:259
+#, kde-format
+msgid ""
+"Add an image note to the current basket without having to open the main "
+"window."
+msgstr "Pievienot pašreizējam grozam attēla piezīmi, neatverot galveno logu."
+
+#: src/bnpview.cpp:263 src/settings.cpp:588
+#, kde-format
+msgid "Insert link note"
+msgstr "Ievietot saites piezīmi"
+
+#: src/bnpview.cpp:265
+#, kde-format
+msgid ""
+"Add a link note to the current basket without having to open the main window."
+msgstr "Pievienot pašreizējam grozam saites piezīmi, neatverot galveno logu."
+
+#: src/bnpview.cpp:269 src/settings.cpp:591
+#, kde-format
+msgid "Insert color note"
+msgstr "Ievietot krāsas piezīmi"
+
+#: src/bnpview.cpp:271
+#, kde-format
+msgid ""
+"Add a color note to the current basket without having to open the main "
+"window."
+msgstr "Pievienot pašreizējam grozam krāsas piezīmi, neatverot galveno logu."
+
+#: src/bnpview.cpp:275
+#, kde-format
+msgid "Pick color from screen"
+msgstr "Paņemt krāsu no ekrāna"
+
+#: src/bnpview.cpp:277
+#, kde-format
+msgid ""
+"Add a color note picked from one pixel on screen to the current basket "
+"without having to open the main window."
+msgstr ""
+"Pievienot pašreizējam grozam krāsas piezīmi ar krāsu, kas paņemta no viena "
+"ekrāna pikseļa, neatverot galveno logu."
+
+#: src/bnpview.cpp:282 src/settings.cpp:592
+#, kde-format
+msgid "Grab screen zone"
+msgstr "Uzņemt ekrāna apgabalu"
+
+#: src/bnpview.cpp:284
+#, kde-format
+msgid ""
+"Grab a screen zone as an image in the current basket without having to open "
+"the main window."
+msgstr ""
+"Uzņemt ekrāna apgabalu kā attēlu pašreizējā grozā, neatverot galveno logu."
+
+#: src/bnpview.cpp:290
+#, kde-format
+msgid "Insert plain text note"
+msgstr "Ievietot vienkārša teksta piezīmi"
+
+#: src/bnpview.cpp:292
+#, kde-format
+msgid ""
+"Add a plain text note to the current basket without having to open the main "
+"window."
+msgstr ""
+"Pievienot pašreizējam grozam vienkārša teksta piezīmi, neatverot galveno "
+"logu."
+
+#: src/bnpview.cpp:301
+#, kde-format
+msgid "Baskets"
+msgstr "Grozi"
+
+#: src/bnpview.cpp:346
+#, kde-format
+msgid ""
+"<h2>Basket Tree</h2>Here is the list of your baskets. You can organize your "
+"data by putting them in different baskets. You can group baskets by subject "
+"by creating new baskets inside others. You can browse between them by "
+"clicking a basket to open it, or reorganize them using drag and drop."
+msgstr ""
+"<h2>Grozu koks</h2>Šeit ir Jūsu grozu saraksts. Datus var kārtot, izvietojot "
+"tos dažādos grozos. Grozus var grupēt pēc tēmas, veidojot jaunus grozus "
+"citos grozos. Starp tiem var pārvietoties, noklikšķinot uz groza, lai to "
+"atvērtu, vai pārkārtot tos, ievelkot un nometot."
+
+#: src/bnpview.cpp:361 src/bnpview.cpp:367
+#, kde-format
+msgid "&Basket Archive..."
+msgstr "&Grozu arhīvs..."
+
+#: src/bnpview.cpp:373
+#, kde-format
+msgid "&HTML Web Page..."
+msgstr "&HTML tīmekļa lapa..."
+
+#: src/bnpview.cpp:379
+#, kde-format
+msgid "Text &File..."
+msgstr "Teksta &datne..."
+
+#: src/bnpview.cpp:384
+#, kde-format
+msgid "&Backup && Restore..."
+msgstr "&Dublēšana un atjaunošana..."
+
+#: src/bnpview.cpp:388
+#, kde-format
+msgid "&Check && Cleanup..."
+msgstr "&Pārbaude un uzkopšana..."
+
+#: src/bnpview.cpp:395
+#, kde-format
+msgid "D&elete"
+msgstr "D&zēst"
+
+#: src/bnpview.cpp:404
+#, kde-format
+msgid "Selects all notes"
+msgstr "Atlasa visas piezīmes"
+
+#: src/bnpview.cpp:407
+#, kde-format
+msgid "U&nselect All"
+msgstr "&Noņemt atlasi visiem"
+
+#: src/bnpview.cpp:409
+#, kde-format
+msgid "Unselects all selected notes"
+msgstr "Noņem atlasi visām atlasītajām piezīmēm"
+
+#: src/bnpview.cpp:412
+#, kde-format
+msgid "&Invert Selection"
+msgstr "&Invertēt atlasi"
+
+#: src/bnpview.cpp:416
+#, kde-format
+msgid "Inverts the current selection of notes"
+msgstr "Invertē pašreizējo piezīmju atlasi"
+
+#: src/bnpview.cpp:419
+#, kde-format
+msgid "&Clear Formatting"
+msgstr "&Notīrīt formatējumu"
+
+#: src/bnpview.cpp:423
+#, kde-format
+msgctxt "Verb; not Menu"
+msgid "&Edit..."
+msgstr "&Rediģēt..."
+
+#: src/bnpview.cpp:430
+#, kde-format
+msgid "&Open"
+msgstr "&Atvērt"
+
+#: src/bnpview.cpp:434
+#, kde-format
+msgid "Open &With..."
+msgstr "Atvērt &ar..."
+
+#: src/bnpview.cpp:439
+#, kde-format
+msgid "&Save to File..."
+msgstr "&Saglabāt datnē..."
+
+#: src/bnpview.cpp:443
+#, kde-format
+msgid "&Group"
+msgstr "&Grupēt"
+
+#: src/bnpview.cpp:449
+#, kde-format
+msgid "U&ngroup"
+msgstr "At&grupēt"
+
+#: src/bnpview.cpp:455
+#, kde-format
+msgid "Move on &Top"
+msgstr "Pārvietot uz &augšu"
+
+#: src/bnpview.cpp:461
+#, kde-format
+msgid "Move &Up"
+msgstr "Pārvietot &augšup"
+
+#: src/bnpview.cpp:467
+#, kde-format
+msgid "Move &Down"
+msgstr "Pārvietot &lejup"
+
+#: src/bnpview.cpp:473
+#, kde-format
+msgid "Move on &Bottom"
+msgstr "Pārvietot uz &apakšu"
+
+#: src/bnpview.cpp:484
+#, kde-format
+msgid "Plai&n Text"
+msgstr "Vie&nkāršs teksts"
+
+#: src/bnpview.cpp:491
+#, kde-format
+msgid "&Text"
+msgstr "&Teksts"
+
+#: src/bnpview.cpp:497
+#, kde-format
+msgid "&Link"
+msgstr "&Saite"
+
+#: src/bnpview.cpp:503
+#, kde-format
+msgid "Cross &Reference"
+msgstr "Savstarpējā &atsauce"
+
+#: src/bnpview.cpp:508
+#, kde-format
+msgid "&Image"
+msgstr "&Attēls"
+
+#: src/bnpview.cpp:513
+#, kde-format
+msgid "&Color"
+msgstr "&Krāsa"
+
+#: src/bnpview.cpp:518
+#, kde-format
+msgid "L&auncher"
+msgstr "P&alaidējs"
+
+#: src/bnpview.cpp:523
+#, kde-format
+msgid "Import Launcher for &desktop application..."
+msgstr "Importēt &darbvirsmas lietotnes palaidēju..."
+
+#: src/bnpview.cpp:528
+#, kde-format
+msgid "Im&port Icon..."
+msgstr "Im&portēt ikonu..."
+
+#: src/bnpview.cpp:533 src/noteedit.cpp:546
+#, kde-format
+msgid "Load From &File..."
+msgstr "Ielādēt no &datnes..."
+
+#: src/bnpview.cpp:569
+#, kde-format
+msgid "C&olor from Screen"
+msgstr "K&rāsa no ekrāna"
+
+#: src/bnpview.cpp:574
+#, kde-format
+msgid "Grab Screen &Zone"
+msgstr "Uzņemt ekrāna &apgabalu"
+
+#: src/bnpview.cpp:595
+#, kde-format
+msgid "&New Basket..."
+msgstr "&Jauns grozs..."
+
+#: src/bnpview.cpp:601
+#, kde-format
+msgid "New &Sub-Basket..."
+msgstr "Jauns &apakšgrozs..."
+
+#: src/bnpview.cpp:606
+#, kde-format
+msgid "New Si&bling Basket..."
+msgstr "Jauns &blakusgrozs..."
+
+#: src/bnpview.cpp:609
+#, kde-format
+msgid "&New"
+msgstr "&Jauns"
+
+#: src/bnpview.cpp:619
+#, kde-format
+msgid "&Properties..."
+msgstr "Ī&pašības..."
+
+#: src/bnpview.cpp:625
+#, kde-format
+msgid "Sort Children Ascending"
+msgstr "Kārtot bērnus augošā secībā"
+
+#: src/bnpview.cpp:630
+#, kde-format
+msgid "Sort Children Descending"
+msgstr "Kārtot bērnus dilstošā secībā"
+
+#: src/bnpview.cpp:635
+#, kde-format
+msgid "Sort Siblings Ascending"
+msgstr "Kārtot blakusgrozus augošā secībā"
+
+#: src/bnpview.cpp:640
+#, kde-format
+msgid "Sort Siblings Descending"
+msgstr "Kārtot blakusgrozus dilstošā secībā"
+
+#: src/bnpview.cpp:645
+#, kde-format
+msgctxt "Remove Basket"
+msgid "&Remove"
+msgstr "&Noņemt"
+
+#: src/bnpview.cpp:652
+#, kde-format
+msgctxt "Password protection"
+msgid "Pass&word..."
+msgstr "Pa&role..."
+
+#: src/bnpview.cpp:657
+#, kde-format
+msgctxt "Lock Basket"
+msgid "&Lock"
+msgstr "&Slēgt"
+
+#: src/bnpview.cpp:671
+#, kde-format
+msgid "&Filter"
+msgstr "&Filtrs"
+
+#: src/bnpview.cpp:683
+#, kde-format
+msgid "&Search All"
+msgstr "&Meklēt visur"
+
+#: src/bnpview.cpp:691
+#, kde-format
+msgid "&Reset Filter"
+msgstr "&Atiestatīt filtru"
+
+#: src/bnpview.cpp:699
+#, kde-format
+msgid "&Previous Basket"
+msgstr "&Iepriekšējais grozs"
+
+#: src/bnpview.cpp:705
+#, kde-format
+msgid "&Next Basket"
+msgstr "&Nākamais grozs"
+
+#: src/bnpview.cpp:711
+#, kde-format
+msgid "&Fold Basket"
+msgstr "&Sakļaut grozu"
+
+#: src/bnpview.cpp:717
+#, kde-format
+msgid "&Expand Basket"
+msgstr "&Izvērst grozu"
+
+#: src/bnpview.cpp:725
+#, kde-format
+msgid "Convert text notes to rich text notes"
+msgstr "Pārvērst teksta piezīmes formatēta teksta piezīmēs"
+
+#: src/bnpview.cpp:734
+#, kde-format
+msgid "&Welcome Baskets"
+msgstr "&Sveiciena grozi"
+
+#: src/bnpview.cpp:999
+#, kde-format
+msgid "Plain Text Notes Conversion"
+msgstr "Vienkārša teksta piezīmju pārvēršana"
+
+#: src/bnpview.cpp:1000
+#, kde-format
+msgid "Converting plain text notes to rich text ones..."
+msgstr "Pārvērš vienkārša teksta piezīmes formatēta teksta piezīmēs..."
+
+#: src/bnpview.cpp:1574
+#, kde-format
+msgid "Locked"
+msgstr "Slēgts"
+
+#: src/bnpview.cpp:1578
+#, kde-format
+msgid "No notes"
+msgstr "Nav piezīmju"
+
+#: src/bnpview.cpp:1580
+#, kde-format
+msgid "%1 note"
+msgid_plural "%1 notes"
+msgstr[0] "%1 piezīme"
+msgstr[1] "%1 piezīmes"
+msgstr[2] "%1 piezīmju"
+
+#: src/bnpview.cpp:1581
+#, kde-format
+msgid "%1 selected"
+msgid_plural "%1 selected"
+msgstr[0] "atlasīta %1"
+msgstr[1] "atlasītas %1"
+msgstr[2] "atlasīts %1"
+
+#: src/bnpview.cpp:1582
+#, kde-format
+msgid "all matches"
+msgstr "visas atbilst"
+
+#: src/bnpview.cpp:1582
+#, kde-format
+msgid "no filter"
+msgstr "bez filtra"
+
+#: src/bnpview.cpp:1584
+#, kde-format
+msgid "%1 match"
+msgid_plural "%1 matches"
+msgstr[0] "%1 atbilstība"
+msgstr[1] "%1 atbilstības"
+msgstr[2] "%1 atbilstību"
+
+#: src/bnpview.cpp:1585
+#, kde-format
+msgctxt "e.g. '18 notes, 10 matches, 5 selected'"
+msgid "%1, %2, %3"
+msgstr "%1, %2, %3"
+
+#: src/bnpview.cpp:1718
+#, kde-format
+msgid "The plain text notes have been converted to rich text."
+msgstr "Vienkārša teksta piezīmes ir pārvērstas formatētā tekstā."
+
+#: src/bnpview.cpp:1718 src/bnpview.cpp:1720
+#, kde-format
+msgid "Conversion Finished"
+msgstr "Pārvēršana pabeigta"
+
+#: src/bnpview.cpp:1720
+#, kde-format
+msgid "There are no plain text notes to convert."
+msgstr "Nav vienkārša teksta piezīmju, ko pārvērst."
+
+#: src/bnpview.cpp:1737
+#, kde-format
+msgid ""
+"<p><b>The file basketui.rc seems to not exist or is too old.<br>%1 cannot "
+"run without it and will stop.</b></p><p>Please check your installation of %2."
+"</p><p>If you do not have administrator access to install the application "
+"system wide, you can copy the file basketui.rc from the installation archive "
+"to the folder <a href='file://%3'>%4</a>.</p><p>As last resort, if you are "
+"sure the application is correctly installed but you had a preview version of "
+"it, try to remove the file %5basketui.rc</p>"
+msgstr ""
+"<p><b>Šķiet, datne basketui.rc neeksistē vai ir pārāk veca.<br>%1 bez tās "
+"nevar darboties un tiks apturēta.</b></p><p>Lūdzu, pārbaudiet %2 instalāciju."
+"</p><p>Ja Jums nav administratora piekļuves, lai instalētu lietotni visai "
+"sistēmai, varat nokopēt datni basketui.rc no instalācijas arhīva uz mapi <a "
+"href='file://%3'>%4</a>.</p><p>Kā pēdējo līdzekli, ja zināt droši, ka "
+"lietotne ir pareizi instalēta, bet Jums bija tās priekšskatījuma versija, "
+"mēģiniet izņemt datni %5basketui.rc</p>"
+
+#: src/bnpview.cpp:1751
+#, kde-format
+msgid "Resource not Found"
+msgstr "Resurss nav atrasts"
+
+#: src/bnpview.cpp:1780
+#, kde-format
+msgid "Cannot add note."
+msgstr "Nevar pievienot piezīmi."
+
+#: src/bnpview.cpp:1896
+#, kde-format
+msgid ""
+"<qt>Do you really want to remove the basket <b>%1</b> and its contents?</qt>"
+msgstr "<qt>Vai tiešām vēlaties izņemt grozu <b>%1</b> un tā saturu?</qt>"
+
+#: src/bnpview.cpp:1897
+#, kde-format
+msgid "Remove Basket"
+msgstr "Izņemt grozu"
+
+#: src/bnpview.cpp:1898
+#, kde-format
+msgid "&Remove Basket"
+msgstr "&Izņemt grozu"
+
+#: src/bnpview.cpp:1908
+#, kde-format
+msgid ""
+"<qt><b>%1</b> has the following children baskets.<br>Do you want to remove "
+"them too?</qt>"
+msgstr ""
+"<qt><b>%1</b> ir šādi pakārtotie grozi.<br>Vai vēlaties izņemt arī tos?</qt>"
+
+#: src/bnpview.cpp:1910
+#, kde-format
+msgid "Remove Children Baskets"
+msgstr "Izņemt pakārtotos grozus"
+
+#: src/bnpview.cpp:1911
+#, kde-format
+msgid "&Remove Children Baskets"
+msgstr "&Izņemt pakārtotos grozus"
+
+#: src/bnpview.cpp:1981 src/bnpview.cpp:2028
+#, kde-format
+msgid "Basket Archives"
+msgstr "Grozu arhīvi"
+
+#: src/bnpview.cpp:1991 src/htmlexporter.cpp:68
+#, kde-format
+msgid "The file <b>%1</b> already exists. Do you really want to overwrite it?"
+msgstr "Datne <b>%1</b> jau eksistē. Vai tiešām vēlaties to pārrakstīt?"
+
+#: src/bnpview.cpp:1992 src/htmlexporter.cpp:69
+#, kde-format
+msgid "Overwrite File?"
+msgstr "Pārrakstīt datni?"
+
+#: src/bnpview.cpp:2402
+#, kde-format
+msgid "&Assign new Tag..."
+msgstr "&Piešķirt jaunu birku..."
+
+#: src/bnpview.cpp:2407
+#, kde-format
+msgid "&Remove All"
+msgstr "&Noņemt visas"
+
+#: src/common.cpp:58
+#, kde-format
+msgid "Please enter the password for the following private key:"
+msgstr "Lūdzu, ievadiet šīs privātās atslēgas paroli:"
+
+#: src/common.cpp:60
+#, kde-format
+msgid "Please enter the password for the basket <b>%1</b>:"
+msgstr "Lūdzu, ievadiet groza <b>%1</b> paroli:"
+
+#: src/common.cpp:96
+#, kde-format
+msgid "Please assign a password to the basket <b>%1</b>:"
+msgstr "Lūdzu, piešķiriet grozam <b>%1</b> paroli:"
+
+#: src/common.cpp:146
+#, kde-format
+msgid "Error while saving: "
+msgstr "Saglabāšanas kļūda: "
+
+#: src/debugwindow.cpp:25
+#, kde-format
+msgid "Debug Window"
+msgstr "Atkļūdošanas logs"
+
+#: src/filter.cpp:41
+#, kde-format
+msgid "Reset Filter"
+msgstr "Atiestatīt filtru"
+
+#: src/filter.cpp:46
+#, kde-format
+msgid "&Filter: "
+msgstr "&Filtrs: "
+
+#: src/filter.cpp:50
+#, kde-format
+msgid "T&ag: "
+msgstr "Bi&rka: "
+
+#: src/filter.cpp:54
+#, kde-format
+msgid "Filter All Baskets"
+msgstr "Filtrēt visus grozus"
+
+#: src/filter.cpp:131
+#, kde-format
+msgid "(Not tagged)"
+msgstr "(Bez birkām)"
+
+#: src/filter.cpp:132
+#, kde-format
+msgid "(Tagged)"
+msgstr "(Ar birkām)"
+
+#: src/formatimporter.cpp:108
+#, kde-format
+msgid ""
+"<p>Folder mirroring is not possible anymore (see <a href='https://basket-"
+"notepads.github.io'>basket-notepads.github.io</a> for more information).</"
+"p><p>The folder <b>%1</b> has been copied for the basket needs. You can "
+"either delete this folder or delete the basket, or use both. But remember "
+"that modifying one will not modify the other anymore as they are now "
+"separate entities.</p>"
+msgstr ""
+"<p>Mapju spoguļošana vairs nav iespējama (plašāka informācija: <a "
+"href='https://basket-notepads.github.io'>basket-notepads.github.io</a>).</"
+"p><p>Mape <b>%1</b> ir nokopēta groza vajadzībām. Varat izdzēst vai nu šo "
+"mapi, vai grozu, vai izmantot abus. Taču atcerieties, ka viena mainīšana "
+"vairs nemainīs otru, jo tagad tās ir atsevišķas vienības.</p>"
+
+#: src/formatimporter.cpp:114
+#, kde-format
+msgid "Folder Mirror Import"
+msgstr "Spoguļotas mapes importēšana"
+
+#: src/history.cpp:18
+#, kde-format
+msgid "Set current basket to %1"
+msgstr "Iestatīt pašreizējo grozu uz %1"
+
+#: src/htmlexporter.cpp:55
+#, kde-format
+msgid "HTML Documents"
+msgstr "HTML dokumenti"
+
+#: src/htmlexporter.cpp:59 src/htmlexporter.cpp:81
+#, kde-format
+msgid "Export to HTML"
+msgstr "Eksportēt HTML"
+
+#: src/htmlexporter.cpp:82
+#, kde-format
+msgid "Exporting to HTML. Please wait..."
+msgstr "Eksportē HTML. Lūdzu, uzgaidiet..."
+
+#: src/htmlexporter.cpp:117 src/htmlexporter.cpp:153 src/htmlexporter.cpp:163
+#, kde-format
+msgctxt "HTML export folder (files)"
+msgid "%1_files"
+msgstr "%1_datnes"
+
+#: src/htmlexporter.cpp:123 src/htmlexporter.cpp:168
+#, kde-format
+msgctxt "HTML export folder (icons)"
+msgid "icons"
+msgstr "ikonas"
+
+#: src/htmlexporter.cpp:124 src/htmlexporter.cpp:170
+#, kde-format
+msgctxt "HTML export folder (images)"
+msgid "images"
+msgstr "attēli"
+
+#: src/htmlexporter.cpp:125 src/htmlexporter.cpp:166
+#, kde-format
+msgctxt "HTML export folder (baskets)"
+msgid "baskets"
+msgstr "grozi"
+
+#: src/htmlexporter.cpp:158 src/htmlexporter.cpp:164 src/htmlexporter.cpp:165
+#, kde-format
+msgctxt "HTML export folder (data)"
+msgid "data"
+msgstr "dati"
+
+#: src/htmlexporter.cpp:405
+#, kde-format
+msgid ""
+"Made with <a href=\"%1\">%2</a> %3, a tool to take notes and keep "
+"information at hand."
+msgstr ""
+"Izveidots ar <a href=\"%1\">%2</a> %3 — rīku piezīmju veikšanai un "
+"informācijas glabāšanai pa rokai."
+
+#: src/kcolorcombo2.cpp:111 src/kcolorcombo2.cpp:615 src/tagsedit.cpp:357
+#: src/variouswidgets.cpp:394
+#, kde-format
+msgid "(Default)"
+msgstr "(Noklusējums)"
+
+#: src/kcolorcombo2.cpp:123
+#, kde-format
+msgid "Other..."
+msgstr "Cita..."
+
+#. i18n("(Default)")).height() + 2
+#. TODO: isDefaultColorSelected()
+#. index=
+#. index=
+#: src/kcolorcombo2.cpp:639
+#, kde-format
+msgid "R:%1, G:%2, B:%3"
+msgstr "R:%1, G:%2, B:%3"
+
+#: src/kcolorcombo2.cpp:639
+#, kde-format
+msgctxt "color"
+msgid "(Default)"
+msgstr "(Noklusējums)"
+
+#: src/kgpgme.cpp:47
+#, kde-format
+msgid "Private Key List"
+msgstr "Privāto atslēgu saraksts"
+
+#: src/kgpgme.cpp:65
+#, kde-format
+msgid "Email"
+msgstr "E-pasts"
+
+#: src/kgpgme.cpp:65
+#, kde-format
+msgid "ID"
+msgstr "ID"
+
+#: src/kgpgme.cpp:69
+#, kde-format
+msgid "Choose a secret key:"
+msgstr "Izvēlieties slepeno atslēgu:"
+
+#: src/kgpgme.cpp:258
+#, kde-format
+msgid "Key listing unexpectedly truncated."
+msgstr "Atslēgu saraksts negaidīti saīsināts."
+
+#: src/kgpgme.cpp:292
+#, kde-format
+msgid "That public key is not meant for encryption"
+msgstr "Šī publiskā atslēga nav paredzēta šifrēšanai"
+
+#: src/kgpgme.cpp:336
+#, kde-format
+msgid "Unsupported algorithm"
+msgstr "Neatbalstīts algoritms"
+
+#: src/kgpgme.cpp:428
+#, kde-format
+msgid "Wrong password."
+msgstr "Nepareiza parole."
+
+#: src/kgpgme.cpp:443
+#, kde-format
+msgid "Please enter a new password:"
+msgstr "Lūdzu, ievadiet jaunu paroli:"
+
+#: src/linklabel.cpp:605
+#, kde-format
+msgid "I&talic"
+msgstr "&Slīpraksts"
+
+#: src/linklabel.cpp:608
+#, kde-format
+msgid "&Bold"
+msgstr "&Treknraksts"
+
+#: src/linklabel.cpp:616
+#, kde-format
+msgid "Always"
+msgstr "Vienmēr"
+
+#: src/linklabel.cpp:617
+#, kde-format
+msgid "Never"
+msgstr "Nekad"
+
+#: src/linklabel.cpp:618
+#, kde-format
+msgid "On mouse hovering"
+msgstr "Kad pele virs"
+
+#: src/linklabel.cpp:619
+#, kde-format
+msgid "When mouse is outside"
+msgstr "Kad pele ārpusē"
+
+#: src/linklabel.cpp:621
+#, kde-format
+msgid "&Underline:"
+msgstr "&Pasvītrojums:"
+
+#: src/linklabel.cpp:628
+#, kde-format
+msgid "Colo&r:"
+msgstr "Krā&sa:"
+
+#: src/linklabel.cpp:635
+#, kde-format
+msgid "&Mouse hover color:"
+msgstr "&Krāsa, kad pele virs:"
+
+#: src/linklabel.cpp:644
+#, kde-format
+msgid "&Icon size:"
+msgstr "&Ikonas izmērs:"
+
+#: src/linklabel.cpp:650
+#, kde-format
+msgid "None"
+msgstr "Nav"
+
+#: src/linklabel.cpp:651
+#, kde-format
+msgid "Icon size"
+msgstr "Ikonas izmērs"
+
+#: src/linklabel.cpp:652
+#, kde-format
+msgid "Twice the icon size"
+msgstr "Divreiz lielāks par ikonu"
+
+#: src/linklabel.cpp:653
+#, kde-format
+msgid "Three times the icon size"
+msgstr "Trīsreiz lielāks par ikonu"
+
+#: src/linklabel.cpp:655
+#, kde-format
+msgid "&Preview:"
+msgstr "&Priekšskatījums:"
+
+#: src/linklabel.cpp:658
+#, kde-format
+msgid "You disabled preview but still see images?"
+msgstr "Izslēdzāt priekšskatījumu, bet joprojām redzat attēlus?"
+
+#: src/linklabel.cpp:659
+#, kde-format
+msgid ""
+"<p>This is normal because there are several type of notes.<br>This setting "
+"only applies to file and local link notes.<br>The images you see are image "
+"notes, not file notes.<br>File notes are generic documents, whereas image "
+"notes are pictures you can draw in.</p><p>When dropping files to baskets, %1 "
+"detects their type and shows you the content of the files.<br>For instance, "
+"when dropping image or text files, image and text notes are created for them."
+"<br>For type of files %2 does not understand, they are shown as generic file "
+"notes with just an icon or file preview and a filename.</p><p>If you do not "
+"want the application to create notes depending on the content of the files "
+"you drop, go to the \"General\" page and uncheck \"Image or animation\" in "
+"the \"View Content of Added Files for the Following Types\" group.</p>"
+msgstr ""
+"<p>Tā tam arī jābūt, jo ir vairāki piezīmju tipi.<br>Šis iestatījums "
+"attiecas tikai uz datņu un lokālo saišu piezīmēm.<br>Redzamie attēli ir "
+"attēlu piezīmes, nevis datņu piezīmes.<br>Datņu piezīmes ir vispārīgi "
+"dokumenti, bet attēlu piezīmes ir attēli, kuros var zīmēt.</p><p>Nometot "
+"datnes grozos, %1 nosaka to tipu un parāda datņu saturu.<br>Piemēram, "
+"nometot attēlu vai teksta datnes, tām tiek izveidotas attēlu un teksta "
+"piezīmes.<br>Datņu tipus, ko %2 nesaprot, rāda kā vispārīgas datņu piezīmes "
+"tikai ar ikonu vai datnes priekšskatījumu un datnes nosaukumu.</p><p>Ja "
+"nevēlaties, lai lietotne veidotu piezīmes atkarībā no nomesto datņu satura, "
+"atveriet lapu „Vispārīgi“ un grupā „Rādīt pievienoto datņu saturu šiem "
+"tipiem“ noņemiet atzīmi „Attēls vai animācija“.</p>"
+
+#: src/linklabel.cpp:676
+#, kde-format
+msgid "Example"
+msgstr "Piemērs"
+
+#: src/main.cpp:36
+#, kde-format
+msgid "Show the debug window"
+msgstr "Rādīt atkļūdošanas logu"
+
+#: src/main.cpp:38
+#, kde-format
+msgid "Custom folder to load and save baskets and other application data."
+msgstr "Pielāgota mape grozu un citu lietotnes datu ielādei un saglabāšanai."
+
+#: src/main.cpp:39
+#, kde-format
+msgctxt "Command line help: --data-folder <FOLDER>"
+msgid "folder"
+msgstr "mape"
+
+#: src/main.cpp:41
+#, kde-format
+msgid "Automatically hide the main window in the system tray on startup."
+msgstr ""
+"Palaišanas laikā automātiski paslēpt galveno logu sistēmas ikonu joslā."
+
+#: src/main.cpp:43
+#, kde-format
+msgid "Open a basket archive or template."
+msgstr "Atvērt grozu arhīvu vai veidni."
+
+#: src/mainwindow.cpp:75
+#, kde-format
+msgid "Minimize"
+msgstr "Minimizēt"
+
+#: src/mainwindow.cpp:255
+#, kde-format
+msgid "<p>Do you really want to quit %1?</p>"
+msgstr "<p>Vai tiešām vēlaties aizvērt %1?</p>"
+
+#: src/mainwindow.cpp:259
+#, kde-format
+msgid "Quit Confirm"
+msgstr "Iziešanas apstiprinājums"
+
+#: src/newbasketdialog.cpp:89
+#, kde-format
+msgid "New Basket"
+msgstr "Jauns grozs"
+
+#: src/newbasketdialog.cpp:123
+#, kde-format
+msgid "Background color"
+msgstr "Fona krāsa"
+
+#: src/newbasketdialog.cpp:131
+#, kde-format
+msgid "&Manage Templates..."
+msgstr "&Pārvaldīt veidnes..."
+
+#: src/newbasketdialog.cpp:168
+#, kde-format
+msgid "One column"
+msgstr "Viena kolonna"
+
+#: src/newbasketdialog.cpp:178
+#, kde-format
+msgid "Two columns"
+msgstr "Divas kolonnas"
+
+#: src/newbasketdialog.cpp:189
+#, kde-format
+msgid "Three columns"
+msgstr "Trīs kolonnas"
+
+#: src/newbasketdialog.cpp:200
+#, kde-format
+msgid "Free-form"
+msgstr "Brīva forma"
+
+#: src/newbasketdialog.cpp:210
+#, kde-format
+msgid "&Template:"
+msgstr "&Veidne:"
+
+#: src/newbasketdialog.cpp:220
+#, kde-format
+msgid "(Baskets)"
+msgstr "(Grozi)"
+
+#: src/newbasketdialog.cpp:222
+#, kde-format
+msgid "C&reate in:"
+msgstr "Izv&eidot:"
+
+#: src/newbasketdialog.cpp:224
+#, kde-format
+msgid "How is it useful?"
+msgstr "Kā tas noder?"
+
+#: src/newbasketdialog.cpp:225
+#, kde-format
+msgid ""
+"<p>Creating baskets inside of other baskets to form a hierarchy allows you "
+"to be more organized by eg.:</p><ul><li>Grouping baskets by themes or topics;"
+"</li><li>Grouping baskets in folders for different projects;</li><li>Making "
+"sections with sub-baskets representing chapters or pages;</li><li>Making a "
+"group of baskets to export together (to eg. email them to people).</li></ul>"
+msgstr ""
+"<p>Veidojot grozus citos grozos, lai izveidotu hierarhiju, var būt "
+"organizētākam, piem.:</p><ul><li>grupējot grozus pēc tēmām vai jautājumiem;</"
+"li><li>grupējot grozus mapēs dažādiem projektiem;</li><li>veidojot sadaļas "
+"ar apakšgroziem, kas atbilst nodaļām vai lapām;</li><li>veidojot grozu grupu "
+"kopīgai eksportēšanai (piem., lai nosūtītu tos e-pastā).</li></ul>"
+
+#: src/notecontent.cpp:98
+#, kde-format
+msgid "Group"
+msgstr "Grupa"
+
+#: src/notecontent.cpp:100
+#, kde-format
+msgid "Plain Text"
+msgstr "Vienkāršs teksts"
+
+#: src/notecontent.cpp:102
+#, kde-format
+msgid "Text"
+msgstr "Teksts"
+
+#: src/notecontent.cpp:104
+#, kde-format
+msgid "Image"
+msgstr "Attēls"
+
+#: src/notecontent.cpp:106
+#, kde-format
+msgid "Animation"
+msgstr "Animācija"
+
+#: src/notecontent.cpp:108
+#, kde-format
+msgid "Sound"
+msgstr "Skaņa"
+
+#: src/notecontent.cpp:110
+#, kde-format
+msgid "File"
+msgstr "Datne"
+
+#: src/notecontent.cpp:112
+#, kde-format
+msgid "Link"
+msgstr "Saite"
+
+#: src/notecontent.cpp:114
+#, kde-format
+msgid "Cross Reference"
+msgstr "Savstarpējā atsauce"
+
+#: src/notecontent.cpp:116
+#, kde-format
+msgid "Launcher"
+msgstr "Palaidējs"
+
+#: src/notecontent.cpp:118 src/noteedit.cpp:1092
+#, kde-format
+msgid "Color"
+msgstr "Krāsa"
+
+#: src/notecontent.cpp:120 src/notecontent.cpp:122
+#, kde-format
+msgid "Unknown"
+msgstr "Nezināms"
+
+#: src/notecontent.cpp:599
+#, kde-format
+msgid "Edit this plain text"
+msgstr "Rediģēt šo vienkāršo tekstu"
+
+#: src/notecontent.cpp:603
+#, kde-format
+msgid "Edit this text"
+msgstr "Rediģēt šo tekstu"
+
+#: src/notecontent.cpp:607
+#, kde-format
+msgid "Edit this image"
+msgstr "Rediģēt šo attēlu"
+
+#: src/notecontent.cpp:611
+#, kde-format
+msgid "Edit this animation"
+msgstr "Rediģēt šo animāciju"
+
+#: src/notecontent.cpp:615
+#, kde-format
+msgid "Edit the file name of this sound"
+msgstr "Rediģēt šīs skaņas datnes nosaukumu"
+
+#: src/notecontent.cpp:619
+#, kde-format
+msgid "Edit the name of this file"
+msgstr "Rediģēt šīs datnes nosaukumu"
+
+#: src/notecontent.cpp:623
+#, kde-format
+msgid "Edit this link"
+msgstr "Rediģēt šo saiti"
+
+#: src/notecontent.cpp:627
+#, kde-format
+msgid "Edit this cross reference"
+msgstr "Rediģēt šo savstarpējo atsauci"
+
+#: src/notecontent.cpp:631
+#, kde-format
+msgid "Edit this launcher"
+msgstr "Rediģēt šo palaidēju"
+
+#: src/notecontent.cpp:635
+#, kde-format
+msgid "Edit this color"
+msgstr "Rediģēt šo krāsu"
+
+#: src/notecontent.cpp:639
+#, kde-format
+msgid "Edit this unknown object"
+msgstr "Rediģēt šo nezināmo objektu"
+
+#: src/notecontent.cpp:1001
+#, kde-format
+msgid "Opening plain text..."
+msgstr "Atver vienkāršo tekstu..."
+
+#: src/notecontent.cpp:1003
+#, kde-format
+msgid "Opening plain texts..."
+msgstr "Atver vienkāršos tekstus..."
+
+#: src/notecontent.cpp:1005
+#, kde-format
+msgid "Opening plain text with..."
+msgstr "Atver vienkāršo tekstu ar..."
+
+#: src/notecontent.cpp:1007
+#, kde-format
+msgid "Opening plain texts with..."
+msgstr "Atver vienkāršos tekstus ar..."
+
+#: src/notecontent.cpp:1009
+#, kde-format
+msgid "Open plain text with:"
+msgstr "Atvērt vienkāršo tekstu ar:"
+
+#: src/notecontent.cpp:1011
+#, kde-format
+msgid "Open plain texts with:"
+msgstr "Atvērt vienkāršos tekstus ar:"
+
+#: src/notecontent.cpp:1122
+#, kde-format
+msgid "Opening text..."
+msgstr "Atver tekstu..."
+
+#: src/notecontent.cpp:1124
+#, kde-format
+msgid "Opening texts..."
+msgstr "Atver tekstus..."
+
+#: src/notecontent.cpp:1126
+#, kde-format
+msgid "Opening text with..."
+msgstr "Atver tekstu ar..."
+
+#: src/notecontent.cpp:1128
+#, kde-format
+msgid "Opening texts with..."
+msgstr "Atver tekstus ar..."
+
+#: src/notecontent.cpp:1130
+#, kde-format
+msgid "Open text with:"
+msgstr "Atvērt tekstu ar:"
+
+#: src/notecontent.cpp:1132
+#, kde-format
+msgid "Open texts with:"
+msgstr "Atvērt tekstus ar:"
+
+#: src/notecontent.cpp:1255 src/notecontent.cpp:1473
+#, kde-format
+msgid "Size"
+msgstr "Izmērs"
+
+#: src/notecontent.cpp:1255 src/variouswidgets.cpp:216
+#, kde-format
+msgid "%1 by %2 pixels"
+msgstr "%1 × %2 pikseļi"
+
+#: src/notecontent.cpp:1262
+#, kde-format
+msgid "Opening image..."
+msgstr "Atver attēlu..."
+
+#: src/notecontent.cpp:1264
+#, kde-format
+msgid "Opening images..."
+msgstr "Atver attēlus..."
+
+#: src/notecontent.cpp:1266
+#, kde-format
+msgid "Opening image with..."
+msgstr "Atver attēlu ar..."
+
+#: src/notecontent.cpp:1268
+#, kde-format
+msgid "Opening images with..."
+msgstr "Atver attēlus ar..."
+
+#: src/notecontent.cpp:1270
+#, kde-format
+msgid "Open image with:"
+msgstr "Atvērt attēlu ar:"
+
+#: src/notecontent.cpp:1272
+#, kde-format
+msgid "Open images with:"
+msgstr "Atvērt attēlus ar:"
+
+#: src/notecontent.cpp:1297
+#, kde-format
+msgid "Click for full size view"
+msgstr "Noklikšķiniet, lai skatītu pilnā izmērā"
+
+#: src/notecontent.cpp:1384
+#, kde-format
+msgid "Opening animation..."
+msgstr "Atver animāciju..."
+
+#: src/notecontent.cpp:1386
+#, kde-format
+msgid "Opening animations..."
+msgstr "Atver animācijas..."
+
+#: src/notecontent.cpp:1388
+#, kde-format
+msgid "Opening animation with..."
+msgstr "Atver animāciju ar..."
+
+#: src/notecontent.cpp:1390
+#, kde-format
+msgid "Opening animations with..."
+msgstr "Atver animācijas ar..."
+
+#: src/notecontent.cpp:1392
+#, kde-format
+msgid "Open animation with:"
+msgstr "Atvērt animāciju ar:"
+
+#: src/notecontent.cpp:1394
+#, kde-format
+msgid "Open animations with:"
+msgstr "Atvērt animācijas ar:"
+
+#: src/notecontent.cpp:1478
+#, kde-format
+msgid "Type"
+msgstr "Tips"
+
+#: src/notecontent.cpp:1524
+#, kde-format
+msgid "Open this file"
+msgstr "Atvērt šo datni"
+
+#: src/notecontent.cpp:1543
+#, kde-format
+msgid "Opening file..."
+msgstr "Atver datni..."
+
+#: src/notecontent.cpp:1545
+#, kde-format
+msgid "Opening files..."
+msgstr "Atver datnes..."
+
+#: src/notecontent.cpp:1547
+#, kde-format
+msgid "Opening file with..."
+msgstr "Atver datni ar..."
+
+#: src/notecontent.cpp:1549
+#, kde-format
+msgid "Opening files with..."
+msgstr "Atver datnes ar..."
+
+#: src/notecontent.cpp:1551
+#, kde-format
+msgid "Open file with:"
+msgstr "Atvērt datni ar:"
+
+#: src/notecontent.cpp:1553
+#, kde-format
+msgid "Open files with:"
+msgstr "Atvērt datnes ar:"
+
+#: src/notecontent.cpp:1654
+#, kde-format
+msgid "Open this sound"
+msgstr "Atvērt šo skaņu"
+
+#: src/notecontent.cpp:1680
+#, kde-format
+msgid "Opening sound..."
+msgstr "Atver skaņu..."
+
+#: src/notecontent.cpp:1682
+#, kde-format
+msgid "Opening sounds..."
+msgstr "Atver skaņas..."
+
+#: src/notecontent.cpp:1684
+#, kde-format
+msgid "Opening sound with..."
+msgstr "Atver skaņu ar..."
+
+#: src/notecontent.cpp:1686
+#, kde-format
+msgid "Opening sounds with..."
+msgstr "Atver skaņas ar..."
+
+#: src/notecontent.cpp:1688
+#, kde-format
+msgid "Open sound with:"
+msgstr "Atvērt skaņu ar:"
+
+#: src/notecontent.cpp:1690
+#, kde-format
+msgid "Open sounds with:"
+msgstr "Atvērt skaņas ar:"
+
+#: src/notecontent.cpp:1753 src/notecontent.cpp:2026
+#, kde-format
+msgid "Target"
+msgstr "Mērķis"
+
+#: src/notecontent.cpp:1775 src/notecontent.cpp:2048
+#, kde-format
+msgid "Open this link"
+msgstr "Atvērt šo saiti"
+
+#: src/notecontent.cpp:1801
+#, kde-format
+msgid "Link have no URL to open."
+msgstr "Saitei nav atveramā URL."
+
+#: src/notecontent.cpp:1805
+#, kde-format
+msgid "Opening link target..."
+msgstr "Atver saites mērķi..."
+
+#: src/notecontent.cpp:1807
+#, kde-format
+msgid "Opening link targets..."
+msgstr "Atver saišu mērķus..."
+
+#: src/notecontent.cpp:1809
+#, kde-format
+msgid "Opening link target with..."
+msgstr "Atver saites mērķi ar..."
+
+#: src/notecontent.cpp:1811
+#, kde-format
+msgid "Opening link targets with..."
+msgstr "Atver saišu mērķus ar..."
+
+#: src/notecontent.cpp:1813
+#, kde-format
+msgid "Open link target with:"
+msgstr "Atvērt saites mērķi ar:"
+
+#: src/notecontent.cpp:1815
+#, kde-format
+msgid "Open link targets with:"
+msgstr "Atvērt saišu mērķus ar:"
+
+#: src/notecontent.cpp:2061
+#, kde-format
+msgid "Link to %1"
+msgstr "Saite uz %1"
+
+#: src/notecontent.cpp:2074
+#, kde-format
+msgid "Link has no basket to open."
+msgstr "Saitei nav atveramā groza."
+
+#: src/notecontent.cpp:2078
+#, kde-format
+msgid "Opening basket..."
+msgstr "Atver grozu..."
+
+#: src/notecontent.cpp:2183
+#, kde-format
+msgid "%1 <i>(run in terminal)</i>"
+msgstr "%1 <i>(palaist terminālī)</i>"
+
+#: src/notecontent.cpp:2186
+#, kde-format
+msgid "Comment"
+msgstr "Komentārs"
+
+#: src/notecontent.cpp:2188
+#, kde-format
+msgid "Command"
+msgstr "Komanda"
+
+#: src/notecontent.cpp:2212
+#, kde-format
+msgid "Launch this application"
+msgstr "Palaist šo lietotni"
+
+#: src/notecontent.cpp:2233
+#, kde-format
+msgid "The launcher have no command to run."
+msgstr "Palaidējam nav izpildāmās komandas."
+
+#: src/notecontent.cpp:2237
+#, kde-format
+msgid "Launching application..."
+msgstr "Palaiž lietotni..."
+
+#: src/notecontent.cpp:2239
+#, kde-format
+msgid "Launching applications..."
+msgstr "Palaiž lietotnes..."
+
+#: src/notecontent.cpp:2359
+#, kde-format
+msgctxt "RGB Colorspace: Red/Green/Blue"
+msgid "RGB"
+msgstr "RGB"
+
+#: src/notecontent.cpp:2360
+#, kde-format
+msgid "<i>Red</i>: %1, <i>Green</i>: %2, <i>Blue</i>: %3,"
+msgstr "<i>Sarkans</i>: %1, <i>zaļš</i>: %2, <i>zils</i>: %3,"
+
+#: src/notecontent.cpp:2364
+#, kde-format
+msgctxt "HSV Colorspace: Hue/Saturation/Value"
+msgid "HSV"
+msgstr "HSV"
+
+#: src/notecontent.cpp:2365
+#, kde-format
+msgid "<i>Hue</i>: %1, <i>Saturation</i>: %2, <i>Value</i>: %3,"
+msgstr "<i>Nokrāsa</i>: %1, <i>piesātinājums</i>: %2, <i>vērtība</i>: %3,"
+
+#: src/notecontent.cpp:2369
+#, kde-format
+msgid "CSS Color Name"
+msgstr "CSS krāsas nosaukums"
+
+#: src/notecontent.cpp:2372
+#, kde-format
+msgid "Is Web Color"
+msgstr "Ir tīmekļa krāsa"
+
+#: src/notecontent.cpp:2372
+#, kde-format
+msgid "Yes"
+msgstr "Jā"
+
+#: src/notecontent.cpp:2372
+#, kde-format
+msgid "No"
+msgstr "Nē"
+
+#: src/noteedit.cpp:542
+#, kde-format
+msgid ""
+"Images can not be edited here at the moment (the next version of BasKet Note "
+"Pads will include an image editor).\n"
+"Do you want to open it with an application that understand it?"
+msgstr ""
+"Attēlus šeit pašlaik nevar rediģēt (nākamajā BasKet Note Pads versijā būs "
+"attēlu redaktors).\n"
+"Vai vēlaties to atvērt ar lietotni, kas to saprot?"
+
+#: src/noteedit.cpp:544
+#, kde-format
+msgid "Edit Image Note"
+msgstr "Rediģēt attēla piezīmi"
+
+#: src/noteedit.cpp:569
+#, kde-format
+msgid ""
+"This animated image can not be edited here.\n"
+"Do you want to open it with an application that understands it?"
+msgstr ""
+"Šo animēto attēlu šeit nevar rediģēt.\n"
+"Vai vēlaties to atvērt ar lietotni, kas to saprot?"
+
+#: src/noteedit.cpp:571
+#, kde-format
+msgid "Edit Animation Note"
+msgstr "Rediģēt animācijas piezīmi"
+
+#: src/noteedit.cpp:660
+#, kde-format
+msgid "Edit Color Note"
+msgstr "Rediģēt krāsas piezīmi"
+
+#: src/noteedit.cpp:676
+#, kde-format
+msgid ""
+"The type of this note is unknown and can not be edited here.\n"
+"You however can drag or copy the note into an application that understands "
+"it."
+msgstr ""
+"Šīs piezīmes tips ir nezināms, un to šeit nevar rediģēt.\n"
+"Taču piezīmi var ievilkt vai nokopēt lietotnē, kas to saprot."
+
+#: src/noteedit.cpp:678
+#, kde-format
+msgid "Edit Unknown Note"
+msgstr "Rediģēt nezināmu piezīmi"
+
+#: src/noteedit.cpp:690
+#, kde-format
+msgid "Edit Link Note"
+msgstr "Rediģēt saites piezīmi"
+
+#: src/noteedit.cpp:703 src/noteedit.cpp:867
+#, kde-format
+msgid "Ta&rget:"
+msgstr "&Mērķis:"
+
+#: src/noteedit.cpp:711 src/noteedit.cpp:722
+#, kde-format
+msgid "Auto"
+msgstr "Automātiski"
+
+#: src/noteedit.cpp:714
+#, kde-format
+msgid "&Title:"
+msgstr "&Virsraksts:"
+
+#: src/noteedit.cpp:732 src/noteedit.cpp:990
+#, kde-format
+msgid "&Icon:"
+msgstr "&Ikona:"
+
+#: src/noteedit.cpp:856
+#, kde-format
+msgid "Edit Cross Reference"
+msgstr "Rediģēt savstarpējo atsauci"
+
+#: src/noteedit.cpp:957
+#, kde-format
+msgid "Edit Launcher Note"
+msgstr "Rediģēt palaidēja piezīmi"
+
+#: src/noteedit.cpp:969
+#, kde-format
+msgid "Choose a command to run:"
+msgstr "Izvēlieties izpildāmo komandu:"
+
+#: src/noteedit.cpp:970
+#, kde-format
+msgid "Comman&d:"
+msgstr "Koman&da:"
+
+#. i18n: ectx: property (text), widget (QLabel, tagNameLabel)
+#: src/noteedit.cpp:973 src/tagsedit.ui:97
+#, kde-format
+msgid "&Name:"
+msgstr "&Nosaukums:"
+
+#: src/noteedit.cpp:981
+#, kde-format
+msgid "&Guess"
+msgstr "&Uzminēt"
+
+#: src/noteedit.cpp:1074
+#, kde-format
+msgid "Font"
+msgstr "Fonts"
+
+#: src/noteedit.cpp:1082
+#, kde-format
+msgid "Font Size"
+msgstr "Fonta izmērs"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, bold)
+#: src/noteedit.cpp:1097 src/tagsedit.ui:202
+#, kde-format
+msgid "Bold"
+msgstr "Treknraksts"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, italic)
+#: src/noteedit.cpp:1104 src/tagsedit.ui:228
+#, kde-format
+msgid "Italic"
+msgstr "Slīpraksts"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, underline)
+#: src/noteedit.cpp:1111 src/tagsedit.ui:215
+#, kde-format
+msgid "Underline"
+msgstr "Pasvītrot"
+
+#: src/noteedit.cpp:1119
+#, kde-format
+msgid "Superscript"
+msgstr "Augšraksts"
+
+#: src/noteedit.cpp:1125
+#, kde-format
+msgid "Subscript"
+msgstr "Apakšraksts"
+
+#: src/noteedit.cpp:1132
+#, kde-format
+msgid "Align Left"
+msgstr "Līdzināt pa kreisi"
+
+#: src/noteedit.cpp:1138
+#, kde-format
+msgid "Centered"
+msgstr "Centrēts"
+
+#: src/noteedit.cpp:1144
+#, kde-format
+msgid "Align Right"
+msgstr "Līdzināt pa labi"
+
+#: src/noteedit.cpp:1150
+#, kde-format
+msgid "Justified"
+msgstr "Izlīdzināts"
+
+#: src/noteedit.cpp:1162
+#, kde-format
+msgid "Undo"
+msgstr "Atsaukt"
+
+#: src/noteedit.cpp:1168
+#, kde-format
+msgid "Redo"
+msgstr "Atkārtot"
+
+#: src/notefactory.cpp:423
+#, kde-format
+msgid ""
+"<p>%1 doesn't support the data you've dropped.<br>It however created a "
+"generic note, allowing you to drag or copy it to an application that "
+"understand it.</p><p>If you want the support of these data, please contact "
+"developer.</p>"
+msgstr ""
+"<p>%1 neatbalsta nomestos datus.<br>Tomēr tā izveidoja vispārīgu piezīmi, ko "
+"var ievilkt vai nokopēt lietotnē, kas to saprot.</p><p>Ja vēlaties šo datu "
+"atbalstu, lūdzu, sazinieties ar izstrādātāju.</p>"
+
+#: src/notefactory.cpp:429
+#, kde-format
+msgid "Unsupported MIME Type(s)"
+msgstr "Neatbalstīts(-i) MIME tips(-i)"
+
+#: src/notefactory.cpp:485
+#, kde-format
+msgid "&Move Here\tShift"
+msgstr "&Pārvietot šeit\tShift"
+
+#: src/notefactory.cpp:486
+#, kde-format
+msgid "&Copy Here\tCtrl"
+msgstr "&Kopēt šeit\tCtrl"
+
+#: src/notefactory.cpp:487
+#, kde-format
+msgid "&Link Here\tCtrl+Shift"
+msgstr "&Saistīt šeit\tCtrl+Shift"
+
+#: src/notefactory.cpp:493
+#, kde-format
+msgid "C&ancel\tEscape"
+msgstr "&Atcelt\tEscape"
+
+#: src/notefactory.cpp:988
+#, kde-format
+msgid "Import Icon as Image"
+msgstr "Importēt ikonu kā attēlu"
+
+#: src/notefactory.cpp:989
+#, kde-format
+msgid "Choose the size of the icon to import as an image:"
+msgstr "Izvēlieties importējamās ikonas izmēru:"
+
+#: src/notefactory.cpp:1005
+#, kde-format
+msgid "Load File Content into a Note"
+msgstr "Ielādēt datnes saturu piezīmē"
+
+#: src/passworddialog.cpp:53
+#, kde-format
+msgid "No private key selected."
+msgstr "Nav atlasīta privātā atslēga."
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, PasswordDialog)
+#: src/passworddialog.ui:14
+#, kde-format
+msgctxt "@title:window"
+msgid "Password Protection"
+msgstr "Aizsardzība ar paroli"
+
+#. i18n: ectx: property (text), widget (QRadioButton, noPasswordRadioButton)
+#: src/passworddialog.ui:29
+#, kde-format
+msgid "&No protection"
+msgstr "&Bez aizsardzības"
+
+#. i18n: ectx: property (text), widget (QRadioButton, passwordRadioButton)
+#: src/passworddialog.ui:36
+#, kde-format
+msgid "Protect basket with a &password"
+msgstr "Aizsargāt grozu ar &paroli"
+
+#. i18n: ectx: property (text), widget (QRadioButton, publicPrivateRadioButton)
+#: src/passworddialog.ui:51
+#, kde-format
+msgid "Protect basket with private &key:"
+msgstr "Aizsargāt grozu ar privāto &atslēgu:"
+
+#: src/settings.cpp:453
+#, kde-format
+msgid "On left"
+msgstr "Kreisajā pusē"
+
+#: src/settings.cpp:454
+#, kde-format
+msgid "On right"
+msgstr "Labajā pusē"
+
+#: src/settings.cpp:456
+#, kde-format
+msgid "&Basket tree position:"
+msgstr "&Grozu koka novietojums:"
+
+#: src/settings.cpp:461 src/settings.cpp:719
+#, kde-format
+msgid "On top"
+msgstr "Augšā"
+
+#: src/settings.cpp:462 src/settings.cpp:720
+#, kde-format
+msgid "On bottom"
+msgstr "Apakšā"
+
+#: src/settings.cpp:464
+#, kde-format
+msgid "&Filter bar position:"
+msgstr "&Filtru joslas novietojums:"
+
+#: src/settings.cpp:510
+#, kde-format
+msgid "&Show tooltips in baskets"
+msgstr "&Rādīt rīkpadomus grozos"
+
+#: src/settings.cpp:514
+#, kde-format
+msgid "&Big notes"
+msgstr "&Lielas piezīmes"
+
+#: src/settings.cpp:520
+#, kde-format
+msgid "Behavior"
+msgstr "Uzvedība"
+
+#: src/settings.cpp:525
+#, kde-format
+msgid "&Transform lines starting with * or - to lists in text editors"
+msgstr "&Pārvērst teksta redaktoros sarakstos rindas, kas sākas ar * vai -"
+
+#: src/settings.cpp:529
+#, kde-format
+msgid "Ask confirmation before &deleting notes"
+msgstr "Pirms piezīmju &dzēšanas prasīt apstiprinājumu"
+
+#: src/settings.cpp:533
+#, kde-format
+msgid "Keep text formatting when pasting"
+msgstr "Ielīmējot saglabāt teksta formatējumu"
+
+#: src/settings.cpp:537
+#, kde-format
+msgid "Automatically detect tags from note's content"
+msgstr "Automātiski noteikt birkas no piezīmes satura"
+
+#: src/settings.cpp:544
+#, kde-format
+msgid "&Export tags in texts"
+msgstr "&Eksportēt birkas tekstos"
+
+#: src/settings.cpp:548
+#, kde-format
+msgid "When does this apply?"
+msgstr "Kad tas attiecas?"
+
+#: src/settings.cpp:549
+#, kde-format
+msgid ""
+"It does apply when you copy and paste, or drag and drop notes to a text "
+"editor."
+msgstr ""
+"Tas attiecas, kopējot un ielīmējot vai ievelkot un nometot piezīmes teksta "
+"redaktorā."
+
+#: src/settings.cpp:550
+#, kde-format
+msgid ""
+"If enabled, this property lets you paste the tags as textual equivalents."
+msgstr "Ja ieslēgts, šī īpašība ļauj ielīmēt birkas kā to teksta ekvivalentus."
+
+#. i18n("If filled, this property lets you paste this tag or this state as textual equivalent.") + "<br>" +
+#: src/settings.cpp:551 src/tagsedit.cpp:375
+#, kde-format
+msgid ""
+"For instance, a list of notes with the <b>To Do</b> and <b>Done</b> tags are "
+"exported as lines preceded by <b>[ ]</b> or <b>[x]</b>, representing an "
+"empty checkbox and a checked box."
+msgstr ""
+"Piemēram, piezīmju saraksts ar birkām <b>Darāms</b> un <b>Izdarīts</b> tiek "
+"eksportēts kā rindas, kuru sākumā ir <b>[ ]</b> vai <b>[x]</b>, kas apzīmē "
+"tukšu un atzīmētu izvēles rūtiņu."
+
+#: src/settings.cpp:563
+#, kde-format
+msgid "&Group a new note when clicking on the right of the insertion line"
+msgstr "&Grupēt jaunu piezīmi, noklikšķinot pa labi no ievietošanas līnijas"
+
+#: src/settings.cpp:565
+#, kde-format
+msgid "How to group a new note?"
+msgstr "Kā grupēt jaunu piezīmi?"
+
+#: src/settings.cpp:566
+#, kde-format
+msgid ""
+"<p>When this option is enabled, the insertion-line not only allows you to "
+"insert notes at the cursor position, but also allows you to group a new note "
+"with the one under the cursor:</p>"
+msgstr ""
+"<p>Ja šī opcija ir ieslēgta, ievietošanas līnija ļauj ne tikai ievietot "
+"piezīmes kursora pozīcijā, bet arī grupēt jaunu piezīmi ar to, kas atrodas "
+"zem kursora:</p>"
+
+#: src/settings.cpp:569
+#, kde-format
+msgid ""
+"<p>Place your mouse between notes, where you want to add a new one.<br>Click "
+"on the <b>left</b> of the insertion-line middle-mark to <b>insert</b> a note."
+"<br>Click on the <b>right</b> to <b>group</b> a note, with the one <b>below "
+"or above</b>, depending on where your mouse is.</p>"
+msgstr ""
+"<p>Novietojiet peli starp piezīmēm, kur vēlaties pievienot jaunu."
+"<br>Noklikšķiniet pa <b>kreisi</b> no ievietošanas līnijas vidus atzīmes, "
+"lai <b>ievietotu</b> piezīmi.<br>Noklikšķiniet pa <b>labi</b>, lai "
+"<b>grupētu</b> piezīmi ar <b>zemāk vai augstāk</b> esošo — atkarībā no peles "
+"atrašanās vietas.</p>"
+
+#: src/settings.cpp:585
+#, kde-format
+msgid "Do nothing"
+msgstr "Nedarīt neko"
+
+#: src/settings.cpp:586
+#, kde-format
+msgid "Paste clipboard"
+msgstr "Ielīmēt starpliktuvi"
+
+#: src/settings.cpp:589
+#, kde-format
+msgid "Insert cross reference"
+msgstr "Ievietot savstarpējo atsauci"
+
+#: src/settings.cpp:590
+#, kde-format
+msgid "Insert launcher note"
+msgstr "Ievietot palaidēja piezīmi"
+
+#: src/settings.cpp:593
+#, kde-format
+msgid "Insert color from screen"
+msgstr "Ievietot krāsu no ekrāna"
+
+#: src/settings.cpp:594
+#, kde-format
+msgid "Load note from file"
+msgstr "Ielādēt piezīmi no datnes"
+
+#: src/settings.cpp:595
+#, kde-format
+msgid "Import Launcher for desktop application"
+msgstr "Importēt darbvirsmas lietotnes palaidēju"
+
+#: src/settings.cpp:596
+#, kde-format
+msgid "Import icon"
+msgstr "Importēt ikonu"
+
+#: src/settings.cpp:599
+#, kde-format
+msgid "&Shift+middle-click anywhere:"
+msgstr "&Shift+vidējais klikšķis jebkur:"
+
+#: src/settings.cpp:604
+#, kde-format
+msgid "at cursor position"
+msgstr "kursora pozīcijā"
+
+#: src/settings.cpp:610
+#, kde-format
+msgid "Password Protection"
+msgstr "Aizsardzība ar paroli"
+
+#: src/settings.cpp:619
+#, kde-format
+msgid "A&utomatically lock protected baskets when closed for"
+msgstr "A&utomātiski slēgt aizsargātos grozus, kad tie aizvērti ilgāk par"
+
+#: src/settings.cpp:623
+#, kde-format
+msgid " minutes"
+msgstr " minūtēm"
+
+#: src/settings.cpp:634
+#, kde-format
+msgid "Use GnuPG agent for &private/public key protected baskets"
+msgstr ""
+"Ar privāto/publisko atslēgu aizsargātiem grozie&m izmantot GnuPG aģentu"
+
+#: src/settings.cpp:716
+#, kde-format
+msgid "&Place of new notes:"
+msgstr "Jauno &piezīmju vieta:"
+
+#: src/settings.cpp:721
+#, kde-format
+msgid "At current note"
+msgstr "Pie pašreizējās piezīmes"
+
+#: src/settings.cpp:740
+#, kde-format
+msgid "&New images size:"
+msgstr "&Jauno attēlu izmērs:"
+
+#: src/settings.cpp:753
+#, kde-format
+msgid "&by"
+msgstr "&x"
+
+#: src/settings.cpp:758
+#, kde-format
+msgid "pixels"
+msgstr "pikseļi"
+
+#: src/settings.cpp:760
+#, kde-format
+msgid "&Visualize..."
+msgstr "&Vizualizēt..."
+
+#: src/settings.cpp:768
+#, kde-format
+msgid "View Content of Added Files for the Following Types"
+msgstr "Rādīt pievienoto datņu saturu šiem tipiem"
+
+#: src/settings.cpp:770
+#, kde-format
+msgid "&Plain text"
+msgstr "&Vienkāršs teksts"
+
+#: src/settings.cpp:771
+#, kde-format
+msgid "&HTML page"
+msgstr "&HTML lapa"
+
+#: src/settings.cpp:772
+#, kde-format
+msgid "&Image or animation"
+msgstr "&Attēls vai animācija"
+
+#: src/settings.cpp:773
+#, kde-format
+msgid "&Sound"
+msgstr "&Skaņa"
+
+#: src/settings.cpp:841
+#, kde-format
+msgid "Conference audio record"
+msgstr "Konferences audioieraksts"
+
+#: src/settings.cpp:842
+#, kde-format
+msgid "Annual report"
+msgstr "Gada pārskats"
+
+#: src/settings.cpp:843
+#, kde-format
+msgid "Home folder"
+msgstr "Mājas mape"
+
+#: src/settings.cpp:845
+#, kde-format
+msgid "Launch %1"
+msgstr "Palaist %1"
+
+#: src/settings.cpp:846
+#, kde-format
+msgid "Another basket"
+msgstr "Cits grozs"
+
+#: src/settings.cpp:848
+#, kde-format
+msgid "&Sounds"
+msgstr "&Skaņas"
+
+#: src/settings.cpp:849
+#, kde-format
+msgid "&Files"
+msgstr "&Datnes"
+
+#: src/settings.cpp:850
+#, kde-format
+msgid "&Local Links"
+msgstr "&Lokālās saites"
+
+#: src/settings.cpp:851
+#, kde-format
+msgid "&Network Links"
+msgstr "&Tīkla saites"
+
+#: src/settings.cpp:852
+#, kde-format
+msgid "Launc&hers"
+msgstr "Palaidē&ji"
+
+#: src/settings.cpp:853
+#, kde-format
+msgid "&Cross References"
+msgstr "&Savstarpējās atsauces"
+
+#: src/settings.cpp:894
+#, kde-format
+msgid "General Launch Associations"
+msgstr "Vispārīgās palaišanas asociācijas"
+
+#: src/settings.cpp:897
+#, kde-format
+msgid ""
+"<p>On modern desktop environments, launcher configurations provide "
+"information to the system about how to handle an application.These files are "
+"essential for integrating applications into the desktop environment, to "
+"list, lookup and launch apps with specific configurations</p><p>Here is how "
+"to do if you want to launch Falkon Browser with a specific profile.</"
+"p><ul><li>Open the KDE Menu Editor, and type \"Falkon\" in the search filter;"
+"</li><li>Select \"Falkon\" desktop launcher, right-click, copy and paste;</"
+"li><li>Edit the \"General\" property fields like \"Name\", \"Description\" "
+"or \"Comment\".</li><li>Edit the \"Command-line arguments\" field to "
+"something like \"--profile 'Your-Extensive-Hobby' %%u\".</li></ul><p>Now, "
+"when you choose your new launcher as basket link notes launcher, basket will "
+"open HTTP links with Falkon's \"Your-Extensive-Hobby\" profile</p><p>For "
+"more fine-grained configuration (like opening pdf documents preferably with "
+"Falkon), read the second button tooltip.</p>"
+msgstr ""
+"<p>Mūsdienu darbvirsmas vidēs palaidēju konfigurācijas sniedz sistēmai "
+"informāciju par to, kā apieties ar lietotni. Šīs datnes ir būtiskas lietotņu "
+"integrēšanai darbvirsmas vidē, lai lietotnes ar noteiktu konfigurāciju "
+"varētu uzskaitīt, uzmeklēt un palaist.</p><p>Lūk, kā rīkoties, ja vēlaties "
+"palaist pārlūku Falkon ar noteiktu profilu.</p><ul><li>Atveriet KDE izvēlņu "
+"redaktoru un meklēšanas filtrā ierakstiet „Falkon“;</li><li>Atlasiet "
+"darbvirsmas palaidēju „Falkon“, noklikšķiniet ar labo pogu, nokopējiet un "
+"ielīmējiet;</li><li>Rediģējiet „Vispārīgi“ īpašību laukus, piemēram, "
+"„Nosaukums“, „Apraksts“ vai „Komentārs“.</li><li>Laukā „Komandrindas "
+"argumenti“ ierakstiet kaut ko līdzīgu „--profile 'Your-Extensive-Hobby' %%u“."
+"</li></ul><p>Tagad, izvēloties jauno palaidēju kā groza saišu piezīmju "
+"palaidēju, grozs atvērs HTTP saites ar Falkon profilu „Your-Extensive-"
+"Hobby“</p><p>Precīzākai konfigurācijai (piemēram, lai PDF dokumentus vēlams "
+"atvērtu ar Falkon) izlasiet otrās pogas rīkpadomu.</p>"
+
+#: src/settings.cpp:911
+#, kde-format
+msgid ""
+"<p>When opening Web links, they are opened in different applications, "
+"depending on the content of the link (a Web page, an image, a PDF "
+"document...), such as if they were files on your computer.</p><p>Here is how "
+"to do if you want every Web addresses to be opened in your Web browser. It "
+"is useful if you are not using Plasma (if you are using eg. GNOME, XFCE...)."
+"</p><ul><li>Open the KDE System Settings (if it is not available, try to "
+"type \"systemsettings\" in a command line terminal);</li><li>Go to the "
+"\"Applications\" and then \"Default Applications\" section;</li><li>Choose "
+"\"Web Browser\", check \"with the following command:\" and enter the name of "
+"your Web browser (like \"firefox\" or \"epiphany\").</li></ul><p>Now, when "
+"you click <i>any</i> link that start with \"https://...\", it will be opened "
+"in your Web browser (eg. Mozilla Firefox or Epiphany or...).</p><p>For more "
+"fine-grained configuration (like opening only Web pages in your Web "
+"browser), read the third button tooltip.</p>"
+msgstr ""
+"<p>Tīmekļa saites tiek atvērtas dažādās lietotnēs atkarībā no saites satura "
+"(tīmekļa lapa, attēls, PDF dokuments...), it kā tās būtu datnes Jūsu datorā."
+"</p><p>Lūk, kā rīkoties, ja vēlaties, lai visas tīmekļa adreses tiktu "
+"atvērtas tīmekļa pārlūkā. Tas noder, ja neizmantojat Plasma (ja izmantojat, "
+"piem., GNOME, XFCE...).</p><ul><li>Atveriet KDE sistēmas iestatījumus (ja "
+"tie nav pieejami, mēģiniet komandrindas terminālī ierakstīt "
+"„systemsettings“);</li><li>Atveriet sadaļu „Lietotnes“ un tad „Noklusējuma "
+"lietotnes“;</li><li>Izvēlieties „Tīmekļa pārlūks“, atzīmējiet „ar šo "
+"komandu:“ un ievadiet sava tīmekļa pārlūka nosaukumu (piemēram, „firefox“ "
+"vai „epiphany“).</li></ul><p>Tagad, noklikšķinot uz <i>jebkuras</i> saites, "
+"kas sākas ar „https://...“, tā tiks atvērta Jūsu tīmekļa pārlūkā (piem., "
+"Mozilla Firefox vai Epiphany, vai...).</p><p>Precīzākai konfigurācijai "
+"(piemēram, lai tīmekļa pārlūkā atvērtu tikai tīmekļa lapas) izlasiet trešās "
+"pogas rīkpadomu.</p>"
+
+#: src/settings.cpp:925
+#, kde-format
+msgid ""
+"<p>Here is how to set the application to be used for each type of file. This "
+"also applies to Web links if you choose not to open them systematically in a "
+"Web browser (see the first help link). The default settings should be good "
+"enough for you, but this tip is useful if you are using GNOME, XFCE, or "
+"another environment than Plasma.</p><p>This is an example of how to open "
+"HTML pages in your Web browser (and keep using the other applications for "
+"other addresses or files). Repeat these steps for each type of file you want "
+"to open in a specific application.</p><ul><li>Open the KDE System Settings "
+"(if it is not available, try to type \"systemsettings\" in a command line "
+"terminal);</li><li>Go to the \"Applications\" and then \"File Associations\" "
+"section;</li><li>In the tree, expand \"text\" and click \"html\";</li><li>In "
+"the applications list, add your Web browser as the first entry;</li><li>Do "
+"the same for the type \"application -> xhtml+xml\".</li></ul>"
+msgstr ""
+"<p>Lūk, kā iestatīt katram datņu tipam izmantojamo lietotni. Tas attiecas "
+"arī uz tīmekļa saitēm, ja izvēlaties tās neatvērt vienmēr tīmekļa pārlūkā "
+"(skatiet pirmo palīdzības saiti). Noklusējuma iestatījumiem vajadzētu būt "
+"pietiekami labiem, taču šis padoms noder, ja izmantojat GNOME, XFCE vai citu "
+"vidi, nevis Plasma.</p><p>Šis ir piemērs, kā atvērt HTML lapas tīmekļa "
+"pārlūkā (un turpināt izmantot citas lietotnes citām adresēm vai datnēm). "
+"Atkārtojiet šīs darbības katram datņu tipam, ko vēlaties atvērt noteiktā "
+"lietotnē.</p><ul><li>Atveriet KDE sistēmas iestatījumus (ja tie nav "
+"pieejami, mēģiniet komandrindas terminālī ierakstīt „systemsettings“);</"
+"li><li>Atveriet sadaļu „Lietotnes“ un tad „Datņu asociācijas“;</li><li>Kokā "
+"izvērsiet „text“ un noklikšķiniet uz „html“;</li><li>Lietotņu sarakstā "
+"pievienojiet savu tīmekļa pārlūku kā pirmo ierakstu;</li><li>To pašu "
+"izdariet tipam „application -> xhtml+xml“.</li></ul>"
+
+#: src/settings.cpp:944
+#, kde-format
+msgid "Launch KDE Menu Editor"
+msgstr "Palaist KDE izvēlņu redaktoru"
+
+#: src/settings.cpp:953
+#, kde-format
+msgid "Default Applications"
+msgstr "Noklusējuma lietotnes"
+
+#: src/settings.cpp:962
+#, kde-format
+msgid "File Associations"
+msgstr "Datņu asociācijas"
+
+#: src/settings.cpp:973
+#, kde-format
+msgid "Specific Basket Associations"
+msgstr "Groza specifiskās asociācijas"
+
+#: src/settings.cpp:975
+#, kde-format
+msgid "Open &text notes with a custom application:"
+msgstr "Atvērt &teksta piezīmes ar pielāgotu lietotni:"
+
+#: src/settings.cpp:976
+#, kde-format
+msgid "Open text notes with:"
+msgstr "Atvērt teksta piezīmes ar:"
+
+#: src/settings.cpp:983
+#, kde-format
+msgid "Open &image notes with a custom application:"
+msgstr "Atvērt &attēlu piezīmes ar pielāgotu lietotni:"
+
+#: src/settings.cpp:984
+#, kde-format
+msgid "Open image notes with:"
+msgstr "Atvērt attēlu piezīmes ar:"
+
+#: src/settings.cpp:991
+#, kde-format
+msgid "Open a&nimation notes with a custom application:"
+msgstr "Atvērt a&nimāciju piezīmes ar pielāgotu lietotni:"
+
+#: src/settings.cpp:992
+#, kde-format
+msgid "Open animation notes with:"
+msgstr "Atvērt animāciju piezīmes ar:"
+
+#: src/settings.cpp:999
+#, kde-format
+msgid "Open so&und notes with a custom application:"
+msgstr "Atvērt sk&aņu piezīmes ar pielāgotu lietotni:"
+
+#: src/settings.cpp:1000
+#, kde-format
+msgid "Open sound notes with:"
+msgstr "Atvērt skaņu piezīmes ar:"
+
+#: src/settings.cpp:1007
+#, kde-format
+msgid "Open http link notes with a custom application:"
+msgstr "Atvērt http saišu piezīmes ar pielāgotu lietotni:"
+
+#: src/settings.cpp:1008
+#, kde-format
+msgid "Open http link notes with:"
+msgstr "Atvērt http saišu piezīmes ar:"
+
+#: src/settings.cpp:1016
+#, kde-format
+msgid ""
+"<p>If checked, the application defined below will be used when opening that "
+"type of note.</p><p>Otherwise, the application you've configured in "
+"Konqueror will be used.</p>"
+msgstr ""
+"<p>Ja atzīmēts, atverot šāda tipa piezīmi, tiks izmantota zemāk norādītā "
+"lietotne.</p><p>Pretējā gadījumā tiks izmantota Konqueror konfigurētā "
+"lietotne.</p>"
+
+#: src/settings.cpp:1026
+#, kde-format
+msgid ""
+"<p>Define the application to use for opening that type of note instead of "
+"the application configured in Konqueror.</p>"
+msgstr ""
+"<p>Norādiet lietotni, ar ko atvērt šāda tipa piezīmes, nevis Konqueror "
+"konfigurēto lietotni.</p>"
+
+#: src/settings_versionsync.cpp:78
+#, kde-format
+msgid "Do you really want to remove old versions for all baskets?"
+msgstr "Vai tiešām vēlaties izņemt visu grozu vecās versijas?"
+
+#: src/settings_versionsync.cpp:79
+#, kde-format
+msgid "Remove old Baskets"
+msgstr "Izņemt vecos grozus"
+
+#: src/settings_versionsync.cpp:80
+#, kde-format
+msgid "Version Sync"
+msgstr "Versiju sinhronizācija"
+
+#: src/settings_versionsync.cpp:93
+#, kde-format
+msgid "This will free %1"
+msgstr "Tas atbrīvos %1"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBoxEnable)
+#: src/settings_versionsync.ui:17
+#, kde-format
+msgid "Enable distributed version control"
+msgstr "Ieslēgt izkliedēto versiju kontroli"
+
+#. i18n: ectx: property (text), widget (QLabel, labelWithoutVersionControlSupport)
+#: src/settings_versionsync.ui:24
+#, kde-format
+msgid "BasKet is built without version control (libgit2) support"
+msgstr "BasKet ir būvēta bez versiju kontroles (libgit2) atbalsta"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBoxControl)
+#: src/settings_versionsync.ui:34
+#, kde-format
+msgid "Control"
+msgstr "Vadība"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonClearHistory)
+#: src/settings_versionsync.ui:45
+#, kde-format
+msgid "Clear version history"
+msgstr "Notīrīt versiju vēsturi"
+
+#: src/softwareimporters.cpp:47
+#, kde-format
+msgid "Import Hierarchy"
+msgstr "Importēt hierarhiju"
+
+#: src/softwareimporters.cpp:57
+#, kde-format
+msgid "How to Import the Notes?"
+msgstr "Kā importēt piezīmes?"
+
+#: src/softwareimporters.cpp:61
+#, kde-format
+msgid "&Keep original hierarchy (all notes in separate baskets)"
+msgstr "&Saglabāt sākotnējo hierarhiju (visas piezīmes atsevišķos grozos)"
+
+#: src/softwareimporters.cpp:62
+#, kde-format
+msgid "&First level notes in separate baskets"
+msgstr "&Pirmā līmeņa piezīmes atsevišķos grozos"
+
+#: src/softwareimporters.cpp:63
+#, kde-format
+msgid "&All notes in one basket"
+msgstr "&Visas piezīmes vienā grozā"
+
+#: src/softwareimporters.cpp:107
+#, kde-format
+msgid "Import Text File"
+msgstr "Importēt teksta datni"
+
+#: src/softwareimporters.cpp:111
+#, kde-format
+msgid "Format of the Text File"
+msgstr "Teksta datnes formāts"
+
+#: src/softwareimporters.cpp:116
+#, kde-format
+msgid "Notes separated by an &empty line"
+msgstr "Piezīmes atdalītas ar &tukšu rindu"
+
+#: src/softwareimporters.cpp:117
+#, kde-format
+msgid "One &note per line"
+msgstr "Viena &piezīme rindā"
+
+#: src/softwareimporters.cpp:118
+#, kde-format
+msgid "Notes begin with a &dash (-)"
+msgstr "Piezīmes sākas ar &domuzīmi (-)"
+
+#: src/softwareimporters.cpp:119
+#, kde-format
+msgid "Notes begin with a &star (*)"
+msgstr "Piezīmes sākas ar &zvaigznīti (*)"
+
+#: src/softwareimporters.cpp:120
+#, kde-format
+msgid "&Use another separator:"
+msgstr "&Izmantot citu atdalītāju:"
+
+#: src/softwareimporters.cpp:136
+#, kde-format
+msgid "&All in one note"
+msgstr "&Viss vienā piezīmē"
+
+#: src/softwareimporters.cpp:215
+#, kde-format
+msgctxt "From TextFile.txt"
+msgid "From %1"
+msgstr "No %1"
+
+#: src/tag.cpp:79
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: src/tag.cpp:591
+#, kde-format
+msgid "To Do"
+msgstr "Darāms"
+
+#: src/tag.cpp:591
+#, kde-format
+msgid "Unchecked"
+msgstr "Neatzīmēts"
+
+#: src/tag.cpp:591
+#, kde-format
+msgid "Done"
+msgstr "Izdarīts"
+
+#: src/tag.cpp:592
+#, kde-format
+msgid "Progress"
+msgstr "Progress"
+
+#: src/tag.cpp:592
+#, kde-format
+msgid "0 %"
+msgstr "0 %"
+
+#: src/tag.cpp:592
+#, kde-format
+msgid "25 %"
+msgstr "25 %"
+
+#: src/tag.cpp:593
+#, kde-format
+msgid "50 %"
+msgstr "50 %"
+
+#: src/tag.cpp:593
+#, kde-format
+msgid "75 %"
+msgstr "75 %"
+
+#: src/tag.cpp:593
+#, kde-format
+msgid "100 %"
+msgstr "100 %"
+
+#: src/tag.cpp:646
+#, kde-format
+msgid "Priority"
+msgstr "Prioritāte"
+
+#: src/tag.cpp:646
+#, kde-format
+msgid "Low"
+msgstr "Zema"
+
+#: src/tag.cpp:646
+#, kde-format
+msgid "Medium"
+msgstr "Vidēja"
+
+#: src/tag.cpp:647
+#, kde-format
+msgid "High"
+msgstr "Augsta"
+
+#: src/tag.cpp:647
+#, kde-format
+msgid "Preference"
+msgstr "Vērtējums"
+
+#: src/tag.cpp:647
+#, kde-format
+msgid "Bad"
+msgstr "Slikts"
+
+#: src/tag.cpp:648
+#, kde-format
+msgid "Good"
+msgstr "Labs"
+
+#: src/tag.cpp:648
+#, kde-format
+msgid "Excellent"
+msgstr "Izcils"
+
+#: src/tag.cpp:648
+#, kde-format
+msgid "Highlight"
+msgstr "Izcelts"
+
+#: src/tag.cpp:717
+#, kde-format
+msgid "Important"
+msgstr "Svarīgs"
+
+#: src/tag.cpp:717
+#, kde-format
+msgid "Very Important"
+msgstr "Ļoti svarīgs"
+
+#: src/tag.cpp:717
+#, kde-format
+msgid "Information"
+msgstr "Informācija"
+
+#: src/tag.cpp:718
+#, kde-format
+msgid "Idea"
+msgstr "Ideja"
+
+#: src/tag.cpp:718
+#, kde-format
+msgctxt "The initial of 'Idea'"
+msgid "I."
+msgstr "I."
+
+#: src/tag.cpp:718
+#, kde-format
+msgid "Title"
+msgstr "Virsraksts"
+
+#: src/tag.cpp:719
+#, kde-format
+msgid "Code"
+msgstr "Kods"
+
+#: src/tag.cpp:719
+#, kde-format
+msgid "Work"
+msgstr "Darbs"
+
+#: src/tag.cpp:719
+#, kde-format
+msgctxt "The initial of 'Work'"
+msgid "W."
+msgstr "D."
+
+#: src/tag.cpp:737
+#, kde-format
+msgid "Personal"
+msgstr "Personīgs"
+
+#: src/tag.cpp:737
+#, kde-format
+msgctxt "The initial of 'Personal'"
+msgid "P."
+msgstr "P."
+
+#: src/tag.cpp:737
+#, kde-format
+msgid "Funny"
+msgstr "Jautrs"
+
+#: src/tagsedit.cpp:330
+#, kde-format
+msgid ""
+"This option will enable you to type a cross reference link directly into a "
+"text note. Cross Reference links can have the following syntax:"
+msgstr ""
+"Šī opcija ļauj ierakstīt savstarpējās atsauces saiti tieši teksta piezīmē. "
+"Savstarpējo atsauču saitēm var būt šāda sintakse:"
+
+#: src/tagsedit.cpp:331
+#, kde-format
+msgid "From the top of the tree (Absolute path):"
+msgstr "No koka augšas (absolūtais ceļš):"
+
+#: src/tagsedit.cpp:332
+#, kde-format
+msgid "[[/top level item/child|optional title]]"
+msgstr "[[/augšējais elements/bērns|neobligāts virsraksts]]"
+
+#: src/tagsedit.cpp:332
+#, kde-format
+msgid "Relative to the current basket:"
+msgstr "Relatīvi pret pašreizējo grozu:"
+
+#: src/tagsedit.cpp:333
+#, kde-format
+msgid "[[../sibling|optional title]]"
+msgstr "[[../blakusgrozs|neobligāts virsraksts]]"
+
+#: src/tagsedit.cpp:333
+#, kde-format
+msgid "[[child|optional title]]"
+msgstr "[[bērns|neobligāts virsraksts]]"
+
+#: src/tagsedit.cpp:334
+#, kde-format
+msgid "[[./child|optional title]]"
+msgstr "[[./bērns|neobligāts virsraksts]]"
+
+#: src/tagsedit.cpp:335
+#, kde-format
+msgid "Baskets matching is cAse inSEnsItive."
+msgstr "Grozu atbilstība neņem vērā LielOs Un MAZos burtus."
+
+#: src/tagsedit.cpp:372
+#, kde-format
+msgid ""
+"When you copy and paste or drag and drop notes to a text editor, this text "
+"will be inserted as a textual equivalent of the tag."
+msgstr ""
+"Kopējot un ielīmējot vai ievelkot un nometot piezīmes teksta redaktorā, šis "
+"teksts tiks ievietots kā birkas teksta ekvivalents."
+
+#: src/tagsedit.cpp:381
+#, kde-format
+msgid ""
+"When a note has several lines, you can choose to export the tag or the state "
+"on the first line or on every line of the note."
+msgstr ""
+"Ja piezīmei ir vairākas rindas, varat izvēlēties eksportēt birku vai "
+"stāvokli pirmajā rindā vai katrā piezīmes rindā."
+
+#: src/tagsedit.cpp:383
+#, kde-format
+msgid ""
+"In the example above, the tag of the top note is only exported on the first "
+"line, while the tag of the bottom note is exported on every line of the note."
+msgstr ""
+"Iepriekšējā piemērā augšējās piezīmes birka tiek eksportēta tikai pirmajā "
+"rindā, bet apakšējās piezīmes birka — katrā piezīmes rindā."
+
+#: src/tagsedit.cpp:770
+#, kde-format
+msgid ""
+"Deleting the tag will remove it from every note it is currently assigned to."
+msgstr ""
+"Dzēšot birku, tā tiks noņemta no visām piezīmēm, kurām tā pašlaik piešķirta."
+
+#: src/tagsedit.cpp:771
+#, kde-format
+msgid "Confirm Delete Tag"
+msgstr "Apstiprināt birkas dzēšanu"
+
+#: src/tagsedit.cpp:772
+#, kde-format
+msgid "Delete Tag"
+msgstr "Dzēst birku"
+
+#: src/tagsedit.cpp:775
+#, kde-format
+msgid ""
+"Deleting the state will remove the tag from every note the state is "
+"currently assigned to."
+msgstr ""
+"Dzēšot stāvokli, birka tiks noņemta no visām piezīmēm, kurām šis stāvoklis "
+"pašlaik piešķirts."
+
+#: src/tagsedit.cpp:776
+#, kde-format
+msgid "Confirm Delete State"
+msgstr "Apstiprināt stāvokļa dzēšanu"
+
+#: src/tagsedit.cpp:777
+#, kde-format
+msgid "Delete State"
+msgstr "Dzēst stāvokli"
+
+#. i18n: ectx: property (title), widget (QGroupBox, stateBox)
+#: src/tagsedit.cpp:894 src/tagsedit.cpp:910 src/tagsedit.ui:161
+#, kde-format
+msgid "State"
+msgstr "Stāvoklis"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, TagsEditDialog)
+#: src/tagsedit.ui:14
+#, kde-format
+msgid "Customize Tags"
+msgstr "Pielāgot birkas"
+
+#. i18n: ectx: property (text), widget (QPushButton, newTag)
+#: src/tagsedit.ui:24
+#, kde-format
+msgid "Ne&w Tag"
+msgstr "Jau&na birka"
+
+#. i18n: ectx: property (text), widget (QPushButton, newState)
+#: src/tagsedit.ui:31
+#, kde-format
+msgid "New St&ate"
+msgstr "Jauns stā&voklis"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, moveUp)
+#: src/tagsedit.ui:55
+#, kde-format
+msgid "Move Up (Ctrl+Shift+Up)"
+msgstr "Pārvietot augšup (Ctrl+Shift+Up)"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, moveDown)
+#: src/tagsedit.ui:65
+#, kde-format
+msgid "Move Down (Ctrl+Shift+Down)"
+msgstr "Pārvietot lejup (Ctrl+Shift+Down)"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, deleteTag)
+#: src/tagsedit.ui:75
+#, kde-format
+msgid "Delete"
+msgstr "Dzēst"
+
+#. i18n: ectx: property (title), widget (QGroupBox, tagBox)
+#: src/tagsedit.ui:91
+#, kde-format
+msgid "Tag"
+msgstr "Birka"
+
+#. i18n: ectx: property (text), widget (QLabel, shortcutLabel)
+#: src/tagsedit.ui:110
+#, kde-format
+msgid "S&hortcut:"
+msgstr "Saī&sne:"
+
+#. i18n: ectx: property (text), widget (QPushButton, removeShortcut)
+#: src/tagsedit.ui:120
+#, kde-format
+msgctxt "Remove tag shortcut"
+msgid "&Remove"
+msgstr "&Noņemt"
+
+#. i18n: ectx: property (text), widget (QCheckBox, inherit)
+#: src/tagsedit.ui:127
+#, kde-format
+msgid "&Inherited by new sibling notes"
+msgstr "&Mantot jaunām blakus piezīmēm"
+
+#. i18n: ectx: property (text), widget (QCheckBox, allowCrossRefernce)
+#: src/tagsedit.ui:136
+#, kde-format
+msgid "Allow Cross Reference Links"
+msgstr "Atļaut savstarpējo atsauču saites"
+
+#. i18n: ectx: property (text), widget (HelpLabel, allowCrossReferenceHelp)
+#: src/tagsedit.ui:149
+#, kde-format
+msgid "What does this do?"
+msgstr "Ko tas dara?"
+
+#. i18n: ectx: property (text), widget (QLabel, fontLabel)
+#: src/tagsedit.ui:170
+#, kde-format
+msgid "&Font:"
+msgstr "&Fonts:"
+
+#. i18n: ectx: property (text), widget (QLabel, fontSizeLabel)
+#: src/tagsedit.ui:180
+#, kde-format
+msgid "&Size:"
+msgstr "&Izmērs:"
+
+#. i18n: ectx: property (text), widget (QLabel, stateNameLabel)
+#: src/tagsedit.ui:190
+#, kde-format
+msgid "Na&me:"
+msgstr "No&saukums:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, strike)
+#: src/tagsedit.ui:241
+#, kde-format
+msgid "Strike Through"
+msgstr "Pārsvītrot"
+
+#. i18n: ectx: property (text), widget (HelpLabel, textEquivalentHelp)
+#: src/tagsedit.ui:269
+#, kde-format
+msgid "What is this for?"
+msgstr "Kam tas paredzēts?"
+
+#. i18n: ectx: property (text), widget (QLabel, backgroundColorLabel)
+#: src/tagsedit.ui:276
+#, kde-format
+msgid "&Background:"
+msgstr "&Fons:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, onEveryLines)
+#: src/tagsedit.ui:286
+#, kde-format
+msgid "On ever&y line"
+msgstr "Katrā rind&ā"
+
+#. i18n: ectx: property (text), widget (QLabel, textColorLabel)
+#: src/tagsedit.ui:296
+#, kde-format
+msgid "Co&lor:"
+msgstr "Krā&sa:"
+
+#. i18n: ectx: property (text), widget (QLabel, textEquivalentLabel)
+#: src/tagsedit.ui:309
+#, kde-format
+msgid "Te&xt equivalent:"
+msgstr "Te&ksta ekvivalents:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel)
+#: src/tagsedit.ui:322
+#, kde-format
+msgid "&Text:"
+msgstr "&Teksts:"
+
+#. i18n: ectx: property (text), widget (QPushButton, removeEmblem)
+#: src/tagsedit.ui:347
+#, kde-format
+msgctxt "Remove tag emblem"
+msgid "Remo&ve"
+msgstr "Noņe&mt"
+
+#. i18n: ectx: property (text), widget (HelpLabel, onEveryLinesHelp)
+#: src/tagsedit.ui:379
+#, kde-format
+msgid "What does this mean?"
+msgstr "Ko tas nozīmē?"
+
+#. i18n: ectx: property (text), widget (QLabel, emblemLabel)
+#: src/tagsedit.ui:386
+#, kde-format
+msgid "&Emblem:"
+msgstr "&Emblēma:"
+
+#: src/tools.cpp:752
+#, kde-format
+msgctxt "Document/application separator in titlebar"
+msgid " – "
+msgstr " – "
+
+#: src/variouswidgets.cpp:112
+#, kde-format
+msgctxt "'<name> (<generic name>)' of application, e.g. 'KWrite (Text Editor)'"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: src/variouswidgets.cpp:118
+#, kde-format
+msgid "Choose an Application Launcher ..."
+msgstr "Izvēlieties lietotņu palaidēju ..."
+
+#: src/variouswidgets.cpp:119
+#, kde-format
+msgid "Use KDE Plasma Application Launchers to open your Basket Notes"
+msgstr "Izmantot KDE Plasma lietotņu palaidējus grozu piezīmju atvēršanai"
+
+#: src/variouswidgets.cpp:139 src/variouswidgets.cpp:140
+#: src/variouswidgets.cpp:141 src/variouswidgets.cpp:142
+#: src/variouswidgets.cpp:143 src/variouswidgets.cpp:144
+#: src/variouswidgets.cpp:267 src/variouswidgets.cpp:268
+#: src/variouswidgets.cpp:269 src/variouswidgets.cpp:270
+#: src/variouswidgets.cpp:271 src/variouswidgets.cpp:272
+#, kde-format
+msgid "%1 by %1 pixels"
+msgstr "%1 × %1 pikseļi"
+
+#: src/variouswidgets.cpp:199
+#, kde-format
+msgid ""
+"Resize the window to select the image size\n"
+"and close it or press Escape to accept changes."
+msgstr ""
+"Mainiet loga izmēru, lai izvēlētos attēla izmēru,\n"
+"un aizveriet to vai nospiediet Escape, lai pieņemtu izmaiņas."
