@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: basket\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-14 00:46+0000\n"
-"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -155,7 +155,7 @@ msgid ""
 "makes it easy to record ideas as you think, and quickly find them later. "
 "Organizing your notes has never been so easy.</p>"
 msgstr ""
-"<p><b>Rūpējas par Jūsu idejām.</b></p><p>Piezīmju lietotne, kas ļauj viegli "
+"<p><b>Rūpējas par jūsu idejām.</b></p><p>Piezīmju lietotne, kas ļauj viegli "
 "pierakstīt idejas, kamēr domājat, un vēlāk ātri tās atrast. Kārtot piezīmes "
 "vēl nekad nav bijis tik viegli.</p>"
 
@@ -339,7 +339,7 @@ msgid ""
 "folder manually (eg. adding a file in a basket folder will not add that file "
 "to the basket).</p>"
 msgstr ""
-"<p>Mapi, kurā %1 glabā Jūsu grozus, var pārvietot, lai:</p><ul><li>Glabātu "
+"<p>Mapi, kurā %1 glabā jūsu grozus, var pārvietot, lai:</p><ul><li>Glabātu "
 "grozus redzamā vietā mājas mapē, piemēram, ~/Notes vai ~/Baskets, lai varētu "
 "tos pašrocīgi dublēt, kad vēlaties.</li><li>Glabātu grozus serverī, lai tos "
 "koplietotu starp diviem datoriem.<br>Šajā gadījumā piemontējiet koplietoto "
@@ -455,7 +455,7 @@ msgid ""
 "This is a safety copy of your baskets like they were before you started to "
 "restore the backup %1."
 msgstr ""
-"Šī ir Jūsu grozu drošības kopija tādā stāvoklī, kādā tie bija pirms "
+"Šī ir jūsu grozu drošības kopija tādā stāvoklī, kādā tie bija pirms "
 "dublējuma %1 atjaunošanas sākuma."
 
 #: src/backup.cpp:273
@@ -465,7 +465,7 @@ msgid ""
 "restore, you can remove this folder."
 msgstr ""
 "Ja atjaunošana bija veiksmīga un atjaunojāt to, ko vēlējāties, šo mapi var "
-"izņemt."
+"noņemt."
 
 #: src/backup.cpp:274
 #, kde-format
@@ -1236,7 +1236,7 @@ msgid ""
 "by creating new baskets inside others. You can browse between them by "
 "clicking a basket to open it, or reorganize them using drag and drop."
 msgstr ""
-"<h2>Grozu koks</h2>Šeit ir Jūsu grozu saraksts. Datus var kārtot, izvietojot "
+"<h2>Grozu koks</h2>Šeit ir jūsu grozu saraksts. Datus var kārtot, izvietojot "
 "tos dažādos grozos. Grozus var grupēt pēc tēmas, veidojot jaunus grozus "
 "citos grozos. Starp tiem var pārvietoties, noklikšķinot uz groza, lai to "
 "atvērtu, vai pārkārtot tos, ievelkot un nometot."
@@ -1608,11 +1608,11 @@ msgid ""
 msgstr ""
 "<p><b>Šķiet, datne basketui.rc neeksistē vai ir pārāk veca.<br>%1 bez tās "
 "nevar darboties un tiks apturēta.</b></p><p>Lūdzu, pārbaudiet %2 instalāciju."
-"</p><p>Ja Jums nav administratora piekļuves, lai instalētu lietotni visai "
+"</p><p>Ja jums nav administratora piekļuves, lai instalētu lietotni visai "
 "sistēmai, varat nokopēt datni basketui.rc no instalācijas arhīva uz mapi <a "
 "href='file://%3'>%4</a>.</p><p>Kā pēdējo līdzekli, ja zināt droši, ka "
-"lietotne ir pareizi instalēta, bet Jums bija tās priekšskatījuma versija, "
-"mēģiniet izņemt datni %5basketui.rc</p>"
+"lietotne ir pareizi instalēta, bet jums bija tās priekšskatījuma versija, "
+"mēģiniet noņemt datni %5basketui.rc</p>"
 
 #: src/bnpview.cpp:1751
 #, kde-format
@@ -1628,17 +1628,17 @@ msgstr "Nevar pievienot piezīmi."
 #, kde-format
 msgid ""
 "<qt>Do you really want to remove the basket <b>%1</b> and its contents?</qt>"
-msgstr "<qt>Vai tiešām vēlaties izņemt grozu <b>%1</b> un tā saturu?</qt>"
+msgstr "<qt>Vai tiešām vēlaties noņemt grozu <b>%1</b> un tā saturu?</qt>"
 
 #: src/bnpview.cpp:1897
 #, kde-format
 msgid "Remove Basket"
-msgstr "Izņemt grozu"
+msgstr "Noņemt grozu"
 
 #: src/bnpview.cpp:1898
 #, kde-format
 msgid "&Remove Basket"
-msgstr "&Izņemt grozu"
+msgstr "&Noņemt grozu"
 
 #: src/bnpview.cpp:1908
 #, kde-format
@@ -1646,17 +1646,17 @@ msgid ""
 "<qt><b>%1</b> has the following children baskets.<br>Do you want to remove "
 "them too?</qt>"
 msgstr ""
-"<qt><b>%1</b> ir šādi pakārtotie grozi.<br>Vai vēlaties izņemt arī tos?</qt>"
+"<qt><b>%1</b> ir šādi pakārtotie grozi.<br>Vai vēlaties noņemt arī tos?</qt>"
 
 #: src/bnpview.cpp:1910
 #, kde-format
 msgid "Remove Children Baskets"
-msgstr "Izņemt pakārtotos grozus"
+msgstr "Noņemt pakārtotos grozus"
 
 #: src/bnpview.cpp:1911
 #, kde-format
 msgid "&Remove Children Baskets"
-msgstr "&Izņemt pakārtotos grozus"
+msgstr "&Noņemt pakārtotos grozus"
 
 #: src/bnpview.cpp:1981 src/bnpview.cpp:2028
 #, kde-format
@@ -3206,7 +3206,7 @@ msgid ""
 "browser), read the third button tooltip.</p>"
 msgstr ""
 "<p>Tīmekļa saites tiek atvērtas dažādās lietotnēs atkarībā no saites satura "
-"(tīmekļa lapa, attēls, PDF dokuments...), it kā tās būtu datnes Jūsu datorā."
+"(tīmekļa lapa, attēls, PDF dokuments...), it kā tās būtu datnes jūsu datorā."
 "</p><p>Lūk, kā rīkoties, ja vēlaties, lai visas tīmekļa adreses tiktu "
 "atvērtas tīmekļa pārlūkā. Tas noder, ja neizmantojat Plasma (ja izmantojat, "
 "piem., GNOME, XFCE...).</p><ul><li>Atveriet KDE sistēmas iestatījumus (ja "
@@ -3215,7 +3215,7 @@ msgstr ""
 "lietotnes“;</li><li>Izvēlieties „Tīmekļa pārlūks“, atzīmējiet „ar šo "
 "komandu:“ un ievadiet sava tīmekļa pārlūka nosaukumu (piemēram, „firefox“ "
 "vai „epiphany“).</li></ul><p>Tagad, noklikšķinot uz <i>jebkuras</i> saites, "
-"kas sākas ar „https://...“, tā tiks atvērta Jūsu tīmekļa pārlūkā (piem., "
+"kas sākas ar „https://...“, tā tiks atvērta jūsu tīmekļa pārlūkā (piem., "
 "Mozilla Firefox vai Epiphany, vai...).</p><p>Precīzākai konfigurācijai "
 "(piemēram, lai tīmekļa pārlūkā atvērtu tikai tīmekļa lapas) izlasiet trešās "
 "pogas rīkpadomu.</p>"
@@ -3344,12 +3344,12 @@ msgstr ""
 #: src/settings_versionsync.cpp:78
 #, kde-format
 msgid "Do you really want to remove old versions for all baskets?"
-msgstr "Vai tiešām vēlaties izņemt visu grozu vecās versijas?"
+msgstr "Vai tiešām vēlaties noņemt visu grozu vecās versijas?"
 
 #: src/settings_versionsync.cpp:79
 #, kde-format
 msgid "Remove old Baskets"
-msgstr "Izņemt vecos grozus"
+msgstr "Noņemt vecos grozus"
 
 #: src/settings_versionsync.cpp:80
 #, kde-format
